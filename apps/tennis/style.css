@@ -1,0 +1,728 @@
+:root {
+  --shot-ink: #102b4b;
+  --shot-accent: #008b85;
+  font-family: "Segoe UI", "Yu Gothic UI", Meiryo, sans-serif;
+  color: #102b4b;
+  background: #b7e8ec;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button,
+select {
+  font: inherit;
+}
+button,
+.button {
+  cursor: pointer;
+  min-height: 44px;
+  border: 1px solid #9bb2c5;
+  background: #fff;
+  color: #102b4b;
+  border-radius: 12px;
+  padding: 10px 18px;
+  text-decoration: none;
+  font-weight: 650;
+}
+button:hover,
+.button:hover {
+  background: #e8f9f6;
+}
+button:focus-visible,
+a:focus-visible,
+select:focus-visible {
+  outline: 3px solid #007c78;
+  outline-offset: 3px;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.primary {
+  background: #009c95;
+  color: white;
+  border-color: #008e89;
+}
+.primary:hover {
+  background: #008b85;
+}
+[hidden] {
+  display: none !important;
+}
+#tennis-app,
+#court {
+  position: fixed;
+  inset: 0;
+}
+#court canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+header {
+  position: absolute;
+  top: 18px;
+  left: 28px;
+  right: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  pointer-events: none;
+}
+.brand {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.015em;
+  text-decoration: none;
+  color: #102b4b;
+  pointer-events: auto;
+  text-shadow: 0 1px 8px #ffffff88;
+}
+.scoreboard {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  justify-content: center;
+  min-width: 360px;
+  padding: 13px 28px;
+  border-radius: 32px;
+  background: #ffffffed;
+  box-shadow: 0 5px 12px #244d6120;
+  font-size: 27px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.scoreboard b {
+  display: inline-block;
+  min-width: 45px;
+  text-align: center;
+}
+.gear {
+  pointer-events: auto;
+  min-width: 56px;
+  min-height: 56px;
+  padding: 12px;
+  background: #fffffff2;
+  border: 0;
+  border-radius: 17px;
+  box-shadow: 0 4px 14px #244d6120;
+}
+.start-card,
+.result-card {
+  position: absolute;
+  left: 28px;
+  top: 17%;
+  width: 345px;
+  padding: 26px;
+  border-radius: 24px;
+  background: #fffffff5;
+  box-shadow: 0 9px 24px #29485030;
+}
+.start-card h1,
+.result-card h1 {
+  font-size: 42px;
+  margin: 0 0 18px;
+  line-height: 1.2;
+}
+.start-card p:first-of-type {
+  border-top: 1px solid #8fdcd1;
+  padding-top: 18px;
+  font-size: 20px;
+  line-height: 1.7;
+  font-weight: 650;
+  margin: 0 0 25px;
+}
+.start-card > button {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  font-size: 24px;
+  padding: 14px 8px;
+  border-radius: 16px;
+}
+.start-card small {
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 650;
+  margin-top: 18px;
+}
+.connection-note {
+  font-size: 12px;
+  color: #52667a;
+  line-height: 1.6;
+  margin: 14px 0 0;
+}
+.connection-note:empty {
+  display: none;
+}
+.gear svg {
+  width: 32px;
+  height: 32px;
+}
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  pointer-events: auto;
+}
+.graphics-switch {
+  display: flex;
+  padding: 3px;
+  border: 1px solid #9bb2c5;
+  border-radius: 12px;
+  background: #fffffff2;
+}
+.graphics-switch button {
+  min-height: 44px;
+  padding: 7px 12px;
+  border: 0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: transparent;
+}
+.graphics-switch button[aria-pressed="true"] {
+  background: #102b4b;
+  color: white;
+}
+#court .retro-court {
+  image-rendering: pixelated;
+}
+#tennis-app[data-graphics="retro"] {
+  --shot-ink: #182048;
+  --shot-accent: #b85818;
+  font-family: "Consolas", "MS Gothic", monospace;
+}
+#tennis-app[data-graphics="retro"]
+  :is(
+    button,
+    .button,
+    .scoreboard,
+    .start-card,
+    .result-card,
+    .cue,
+    .source,
+    .graphics-switch,
+    .timing-prompt,
+    #shot-feedback,
+    #prediction
+  ) {
+  border-radius: 0;
+  box-shadow: none;
+}
+#tennis-app[data-graphics="retro"]
+  :is(.scoreboard, .start-card, .result-card, .cue, .graphics-switch, .gear) {
+  background: #fff0c0;
+  border: 2px solid #182048;
+}
+#tennis-app[data-graphics="retro"] .cue.go {
+  color: #fff0c0;
+  background: #182048;
+}
+#tennis-app[data-graphics="retro"] .brand {
+  color: #fff0c0;
+  text-shadow: 2px 2px #182048;
+}
+@media (max-width: 600px) {
+  .header-tools {
+    gap: 6px;
+  }
+  .graphics-switch {
+    padding: 1px;
+    border-radius: 8px;
+  }
+  .graphics-switch button {
+    padding: 5px 7px;
+    font-size: 12px;
+  }
+  header .brand {
+    font-size: 15px;
+    max-width: 150px;
+    padding-top: 12px;
+  }
+  header {
+    gap: 8px;
+  }
+}
+@media (min-width: 1100px) {
+  .scoreboard {
+    min-width: 406px;
+    font-size: 30px;
+  }
+  .brand {
+    font-size: 32px;
+  }
+  .cue {
+    min-width: 610px;
+    font-size: 24px;
+  }
+}
+.point-feedback {
+  position: absolute;
+  top: 23%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 40px;
+  font-weight: 800;
+  white-space: nowrap;
+  color: #fff;
+  text-shadow: 0 3px 12px #144658;
+}
+.match-controls {
+  position: absolute;
+  right: 28px;
+  top: 92px;
+  display: flex;
+  gap: 8px;
+}
+.match-controls button {
+  background: #ffffffde;
+}
+.alert {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 108px;
+  max-width: min(660px, 90vw);
+  background: #fff4e7;
+  border: 1px solid #bb7436;
+  color: #753c0c;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 1.7;
+  z-index: 5;
+}
+footer {
+  position: absolute;
+  bottom: 18px;
+  left: 28px;
+  right: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  pointer-events: none;
+}
+.cue {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  padding: 13px 32px;
+  background: #ffffffd9;
+  border-radius: 24px;
+  text-align: center;
+  white-space: nowrap;
+  font-size: 22px;
+  font-weight: 750;
+  min-width: 440px;
+}
+.cue.go {
+  background: #009c95;
+  color: #fff;
+  box-shadow: 0 4px 20px #007d7580;
+}
+.source {
+  font-size: 12px;
+  background: #ffffffde;
+  padding: 7px 11px;
+  border-radius: 16px;
+  color: #29485b;
+}
+.source,
+#demo-swing {
+  pointer-events: auto;
+}
+#demo-swing {
+  margin-left: auto;
+}
+.result-card {
+  top: 18%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(510px, calc(100vw - 36px));
+  z-index: 4;
+}
+.result-card h1 {
+  text-align: center;
+}
+.result-card p {
+  text-align: center;
+  line-height: 1.7;
+}
+.result-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+#result-score {
+  font-size: 30px;
+  font-weight: 750;
+}
+#save-status {
+  font-size: 13px;
+}
+dialog {
+  max-width: 430px;
+  width: calc(100vw - 36px);
+  border: 0;
+  border-radius: 24px;
+  padding: 26px;
+  color: #102b4b;
+  box-shadow: 0 18px 80px #0a304448;
+}
+dialog::backdrop {
+  background: #0d344955;
+}
+dialog h2 {
+  font-size: 26px;
+  margin-top: 0;
+}
+dialog p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #52667a;
+}
+dialog label {
+  display: grid;
+  gap: 8px;
+}
+select {
+  padding: 10px;
+  border: 1px solid #9bb2c5;
+  border-radius: 8px;
+  max-width: 100%;
+  background: #fff;
+  color: #102b4b;
+}
+dialog select {
+  width: 100%;
+  margin: 8px 0;
+}
+dialog button {
+  margin: 4px;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #d8e7e8;
+  margin: 18px 0;
+}
+@media (max-width: 1099px) {
+  .brand {
+    font-size: 22px;
+  }
+  .scoreboard {
+    min-width: 258px;
+    font-size: 22px;
+    gap: 14px;
+    padding: 12px 18px;
+  }
+  .start-card {
+    width: 310px;
+    padding: 22px;
+  }
+  .start-card h1 {
+    font-size: 36px;
+  }
+}
+@media (601px <= width <= 820px) {
+  .scoreboard {
+    top: 64px;
+  }
+  .start-card,
+  .result-card {
+    top: 148px;
+  }
+  .match-controls {
+    top: 148px;
+  }
+}
+@media (max-width: 600px) {
+  header {
+    left: 16px;
+    right: 16px;
+    top: 14px;
+    align-items: flex-start;
+  }
+  .brand {
+    font-size: clamp(14px, 4.3vw, 20px);
+    max-width: 245px;
+    padding-top: 9px;
+  }
+  .gear {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 9px;
+  }
+  .scoreboard {
+    top: 62px;
+    min-width: 280px;
+    font-size: 23px;
+  }
+  .start-card {
+    top: 156px;
+    left: 18px;
+    width: calc(100vw - 36px);
+    padding: 22px;
+  }
+  .start-card h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+  }
+  .start-card p:first-of-type {
+    font-size: 18px;
+    margin-bottom: 18px;
+    padding-top: 14px;
+  }
+  .start-card > button {
+    font-size: 21px;
+    padding: 12px;
+  }
+  .start-card small {
+    font-size: 12px;
+  }
+  .connection-note {
+    margin-top: 10px;
+  }
+  .cue {
+    font-size: 15px;
+    white-space: normal;
+    min-width: 0;
+    width: calc(100vw - 36px);
+    padding: 12px 18px;
+    bottom: 38px;
+  }
+  .source {
+    font-size: 10px;
+  }
+  footer {
+    left: 18px;
+    right: 18px;
+    bottom: 14px;
+  }
+  .match-controls {
+    top: 132px;
+    right: 18px;
+  }
+  .match-controls button {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  .point-feedback {
+    top: 32%;
+    font-size: 28px;
+  }
+  .alert {
+    bottom: 150px;
+    width: calc(100vw - 36px);
+  }
+  .result-card {
+    top: 166px;
+    padding: 22px;
+  }
+  .result-card h1 {
+    font-size: 34px;
+  }
+  #demo-swing {
+    font-size: 12px;
+    padding: 7px 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+  }
+  #ball-guide .timing-ring {
+    width: 64px;
+    height: 64px;
+  }
+}
+
+#shot-hud {
+  pointer-events: none;
+}
+#ball-guide,
+#shot-feedback {
+  position: fixed;
+  pointer-events: none;
+  z-index: 2;
+}
+#ball-guide {
+  width: 80px;
+  height: 80px;
+  transform: translate(-50%, -50%);
+}
+.timing-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--ring-size, 72px);
+  height: var(--ring-size, 72px);
+  transform: translate(-50%, -50%);
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #102b4b80;
+}
+.timing-prompt {
+  position: absolute;
+  bottom: calc(100% + 5px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  border: 2px solid #fff;
+  border-radius: 20px;
+  padding: 6px 14px;
+  color: white;
+  background: var(--shot-ink);
+  box-shadow: 0 3px 12px #102b4b33;
+  font-size: 17px;
+  font-weight: 750;
+}
+#ball-guide.ready .timing-ring {
+  border: 5px solid #fff;
+  box-shadow: 0 0 0 4px var(--shot-accent);
+}
+#ball-guide.ready .timing-prompt {
+  background: #00726e;
+  font-size: 20px;
+}
+#shot-feedback {
+  transform: translate(-50%, -100%);
+  display: grid;
+  gap: 2px;
+  text-align: center;
+  padding: 8px 18px;
+  border: 2px solid white;
+  border-radius: 18px;
+  color: white;
+  background: var(--shot-ink);
+  box-shadow: 0 5px 16px #102b4b30;
+  white-space: nowrap;
+}
+#shot-feedback[data-timing="perfect"] {
+  background: #00726e;
+}
+#shot-feedback strong {
+  font-size: 25px;
+  font-weight: 800;
+}
+#shot-feedback small {
+  font-size: 13px;
+}
+.sound-setting {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+.advice-setting {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 4px;
+  font-size: 15px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.advice-setting input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--shot-accent);
+}
+.advice-note {
+  display: block;
+  margin: 0 0 14px 28px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #52667a;
+}
+.mode-picker {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0;
+}
+.mode-picker button {
+  flex: 1;
+  min-height: 40px;
+  padding: 8px;
+  font-size: 15px;
+}
+.mode-picker button[aria-pressed="true"] {
+  color: white;
+  background: #007d78;
+  border-color: #007d78;
+}
+.sound-setting input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--shot-accent);
+}
+#prediction {
+  position: fixed;
+  left: 50%;
+  bottom: 130px;
+  transform: translateX(-50%);
+  background: #fffffff5;
+  border-radius: 24px;
+  padding: 18px 24px;
+  text-align: center;
+  box-shadow: 0 6px 24px #102b4b30;
+  z-index: 3;
+  width: min(470px, calc(100vw - 36px));
+}
+#prediction h2 {
+  margin: 0 0 14px;
+  font-size: 25px;
+}
+#prediction > div {
+  display: flex;
+  gap: 10px;
+}
+#prediction button {
+  flex: 1;
+  font-size: 20px;
+  min-height: 52px;
+  padding: 10px;
+}
+#prediction small {
+  display: block;
+  font-size: 12px;
+  margin-top: 12px;
+  color: #52667a;
+}
+#record-conditions {
+  margin: 16px 0;
+  font-size: 14px;
+}
+#record-conditions summary {
+  cursor: pointer;
+  padding: 10px 0;
+  font-weight: 700;
+}
+#record-conditions input {
+  padding: 10px;
+  border: 1px solid #9bb2c5;
+  border-radius: 8px;
+  max-width: 100%;
+}
+@media (max-width: 600px) {
+  .timing-prompt {
+    font-size: 15px;
+  }
+  #ball-guide.ready .timing-prompt {
+    font-size: 17px;
+  }
+  #shot-feedback strong {
+    font-size: 21px;
+  }
+}

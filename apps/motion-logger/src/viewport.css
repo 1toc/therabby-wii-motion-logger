@@ -1,0 +1,95 @@
+/* Explicit plot dimensions prevent canvas intrinsic-size feedback during live updates. */
+.graphs {
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 0;
+}
+.graph {
+  min-height: 0;
+}
+.graph canvas {
+  min-height: 0;
+  height: 0;
+  flex: 1 1 0;
+}
+.ir-readout {
+  gap: 2px;
+}
+.ir-readout small {
+  line-height: 1.2;
+}
+@media (min-width: 801px) {
+  .app-header {
+    height: 64px;
+  }
+  .tabs {
+    height: 38px;
+  }
+  .status-strip {
+    min-height: 34px;
+  }
+  .top-grid {
+    height: 260px;
+    min-height: 0;
+  }
+  .bottom-grid {
+    height: 155px;
+    min-height: 0;
+  }
+  .orientation-scene {
+    min-height: 0;
+  }
+  .angles {
+    padding: 7px 0;
+  }
+  .angles strong {
+    font-size: 23px;
+  }
+  .panel-title {
+    min-height: 35px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+  .ir-content,
+  .monitor-content {
+    height: 118px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .dashboard {
+    gap: 10px;
+  }
+  main {
+    padding-bottom: 12px;
+  }
+  footer {
+    min-height: 32px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+  .record-layout .orientation {
+    height: 340px;
+  }
+  .test-ir .ir-content {
+    height: 200px;
+  }
+}
+@media (min-width: 801px) and (min-height: 850px) {
+  .app-header {
+    height: 77px;
+  }
+  .top-grid {
+    height: 420px;
+  }
+  .bottom-grid {
+    height: 220px;
+  }
+  .ir-content,
+  .monitor-content {
+    height: 180px;
+  }
+}
+@media (max-width: 800px) {
+  .graphs {
+    height: 340px;
+  }
+}

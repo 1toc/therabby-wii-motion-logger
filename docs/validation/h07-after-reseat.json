@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-12-05T01:56:17.170Z",
+  "frames": 261,
+  "validGyroFrames": 261,
+  "validOrientationFrames": 261,
+  "lastFrame": {
+    "schemaVersion": "0.1",
+    "deviceId": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "deviceType": "wii_remote",
+    "timestamp": 1796435777167,
+    "monotonicMs": 127152.9449,
+    "sequence": 8870,
+    "dataSource": "LIVE",
+    "connection": {
+      "connected": true,
+      "motionPlusConnected": true,
+      "batteryPercent": 48,
+      "error": null
+    },
+    "acceleration": {
+      "x": 0.06862745098039216,
+      "y": -0.04,
+      "z": 1,
+      "unit": "g",
+      "valid": true,
+      "timestamp": 1796435777167
+    },
+    "gyroscope": {
+      "x": 14.235909355026147,
+      "y": -18.230679837303892,
+      "z": 11.40325392213829,
+      "unit": "deg/s",
+      "valid": true,
+      "timestamp": 1796435777167
+    },
+    "orientation": {
+      "pitch": 8.287597219111994,
+      "roll": -29.450889575514605,
+      "yaw": 15.12120441097992,
+      "quaternion": {
+        "w": 0.9538237311364559,
+        "x": 0.10263617337655004,
+        "y": -0.24212362198563087,
+        "z": 0.14512841731414353
+      },
+      "estimated": true,
+      "valid": true,
+      "timestamp": 1796435777167
+    },
+    "infrared": {
+      "pointCount": 0,
+      "points": [],
+      "valid": true,
+      "timestamp": 1796435777167
+    },
+    "buttons": {
+      "values": {
+        "1": false,
+        "2": false,
+        "Left": false,
+        "Right": false,
+        "Down": false,
+        "Up": false,
+        "+": false,
+        "B": false,
+        "A": false,
+        "-": false,
+        "HOME": false
+      },
+      "valid": true,
+      "timestamp": 1796435777167
+    },
+    "quality": {
+      "sampleRateHz": 99.1434110452428,
+      "calibrated": false,
+      "calibrationStatus": "uncalibrated",
+      "calibrationProgress": 0,
+      "stale": false,
+      "invalidReports": 0
+    },
+    "extension": {
+      "type": "motion_plus",
+      "nunchuk": null,
+      "balance": null
+    },
+    "eventMarker": ""
+  }
+}

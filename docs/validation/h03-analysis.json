@@ -1,0 +1,525 @@
+{
+  "analysis": "H03 actual hardware check; source files unchanged; nominal windows are not exact operation annotations",
+  "sessions": [
+    {
+      "csvFile": "1b8131b7-05b7-42f3-89e7-bb0c5c0d14e7.csv",
+      "metadataFile": "1b8131b7-05b7-42f3-89e7-bb0c5c0d14e7.json",
+      "note": "H03_リモコン単体_加速度",
+      "startedAt": "2026-12-04T21:37:07.727Z",
+      "durationMs": 35431.036700000055,
+      "observedHz": 96.59475943076576,
+      "hostIntervalMs": {
+        "n": 3421,
+        "mean": 10.352528500438469,
+        "sd": 4.41546174646704,
+        "min": 0,
+        "max": 114
+      },
+      "sequenceDiscontinuities": 0,
+      "flags": {
+        "data_source": {
+          "LIVE": 3422
+        },
+        "connection_status": {
+          "connected": 3422
+        },
+        "accel_valid": {
+          "true": 3422
+        },
+        "gyro_valid": {
+          "false": 3422
+        },
+        "orientation_valid": {
+          "false": 3422
+        },
+        "ir_valid": {
+          "true": 3422
+        },
+        "stale": {
+          "false": 3422
+        },
+        "calibration_status": {
+          "uncalibrated": 3422
+        }
+      },
+      "overall": {
+        "rows": 3422,
+        "axes": {
+          "accel_x_g": {
+            "n": 3422,
+            "mean": 1.880752361028435,
+            "sd": 0.008382712232620935,
+            "min": 1.8130841121495327,
+            "max": 1.9158878504672898
+          },
+          "accel_y_g": {
+            "n": 3422,
+            "mean": -0.10259617537975384,
+            "sd": 0.0027778192516697865,
+            "min": -0.12149532710280374,
+            "max": -0.08411214953271028
+          },
+          "accel_z_g": {
+            "n": 3422,
+            "mean": -5.142419410666541,
+            "sd": 0.009162142125910709,
+            "min": -5.155339805825243,
+            "max": -5.135922330097087
+          },
+          "gyro_x_dps": null,
+          "gyro_y_dps": null,
+          "gyro_z_dps": null
+        },
+        "accelerationNormG": {
+          "n": 3422,
+          "mean": 5.476524098531291,
+          "sd": 0.008862455388499191,
+          "min": 5.447526116241304,
+          "max": 5.497544882374327
+        }
+      },
+      "nominalTenSecondWindows": [
+        {
+          "seconds": [
+            0,
+            10
+          ],
+          "rows": 958,
+          "axes": {
+            "accel_x_g": {
+              "n": 958,
+              "mean": 1.8773925428755462,
+              "sd": 0.006714098929200152,
+              "min": 1.8598130841121496,
+              "max": 1.897196261682243
+            },
+            "accel_y_g": {
+              "n": 958,
+              "mean": -0.10247205041656328,
+              "sd": 0.0024677432991159183,
+              "min": -0.102803738317757,
+              "max": -0.08411214953271028
+            },
+            "accel_z_g": {
+              "n": 958,
+              "mean": -5.14143543385284,
+              "sd": 0.008755355237958508,
+              "min": -5.155339805825243,
+              "max": -5.135922330097087
+            },
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": {
+            "n": 958,
+            "mean": 5.474442115896637,
+            "sd": 0.008540870177272095,
+            "min": 5.463256491986876,
+            "max": 5.4943107645526785
+          }
+        },
+        {
+          "seconds": [
+            10,
+            20
+          ],
+          "rows": 964,
+          "axes": {
+            "accel_x_g": {
+              "n": 964,
+              "mean": 1.8823825958816476,
+              "sd": 0.007837914575267241,
+              "min": 1.8130841121495327,
+              "max": 1.9065420560747663
+            },
+            "accel_y_g": {
+              "n": 964,
+              "mean": -0.10251289409392556,
+              "sd": 0.0023133850241298707,
+              "min": -0.102803738317757,
+              "max": -0.08411214953271028
+            },
+            "accel_z_g": {
+              "n": 964,
+              "mean": -5.142347822583854,
+              "sd": 0.009136733043380587,
+              "min": -5.155339805825243,
+              "max": -5.135922330097087
+            },
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": {
+            "n": 964,
+            "mean": 5.477014234901129,
+            "sd": 0.008921569552020767,
+            "min": 5.447526116241304,
+            "max": 5.497544882374327
+          }
+        },
+        {
+          "seconds": [
+            20,
+            30
+          ],
+          "rows": 974,
+          "axes": {
+            "accel_x_g": {
+              "n": 974,
+              "mean": 1.882832140321256,
+              "sd": 0.009103586795612538,
+              "min": 1.8598130841121496,
+              "max": 1.9158878504672898
+            },
+            "accel_y_g": {
+              "n": 974,
+              "mean": -0.10266940451745607,
+              "sd": 0.0032224687410980224,
+              "min": -0.12149532710280374,
+              "max": -0.08411214953271028
+            },
+            "accel_z_g": {
+              "n": 974,
+              "mean": -5.143039413089805,
+              "sd": 0.009356437139283713,
+              "min": -5.155339805825243,
+              "max": -5.135922330097087
+            },
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": {
+            "n": 974,
+            "mean": 5.477824001675558,
+            "sd": 0.008791417802140954,
+            "min": 5.463256491986876,
+            "max": 5.497544882374327
+          }
+        },
+        {
+          "seconds": [
+            30,
+            40
+          ],
+          "rows": 526,
+          "axes": {
+            "accel_x_g": {
+              "n": 526,
+              "mean": 1.8800326925126922,
+              "sd": 0.00866290075390365,
+              "min": 1.8598130841121496,
+              "max": 1.897196261682243
+            },
+            "accel_y_g": {
+              "n": 526,
+              "mean": -0.10283927365765386,
+              "sd": 0.003156250409834278,
+              "min": -0.12149532710280374,
+              "max": -0.08411214953271028
+            },
+            "accel_z_g": {
+              "n": 526,
+              "mean": -5.143194654656869,
+              "sd": 0.00939805730584989,
+              "min": -5.155339805825243,
+              "max": -5.135922330097087
+            },
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": {
+            "n": 526,
+            "mean": 5.477010680738394,
+            "sd": 0.008799496517898398,
+            "min": 5.463256491986876,
+            "max": 5.4943107645526785
+          }
+        },
+        {
+          "seconds": [
+            40,
+            50
+          ],
+          "rows": 0,
+          "axes": {
+            "accel_x_g": null,
+            "accel_y_g": null,
+            "accel_z_g": null,
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": null
+        },
+        {
+          "seconds": [
+            50,
+            60
+          ],
+          "rows": 0,
+          "axes": {
+            "accel_x_g": null,
+            "accel_y_g": null,
+            "accel_z_g": null,
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": null
+        }
+      ]
+    },
+    {
+      "csvFile": "bd4bfd46-664a-4c4f-a938-5ac20a0cac32.csv",
+      "metadataFile": "bd4bfd46-664a-4c4f-a938-5ac20a0cac32.json",
+      "note": "H03_リモコン単体_加速度",
+      "startedAt": "2026-12-04T21:36:43.750Z",
+      "durationMs": 20887.691000000108,
+      "observedHz": 97.50371328637823,
+      "hostIntervalMs": {
+        "n": 2035,
+        "mean": 10.256019656019657,
+        "sd": 3.9680303358899005,
+        "min": 0,
+        "max": 47
+      },
+      "sequenceDiscontinuities": 0,
+      "flags": {
+        "data_source": {
+          "LIVE": 2036
+        },
+        "connection_status": {
+          "connected": 2036
+        },
+        "accel_valid": {
+          "true": 2036
+        },
+        "gyro_valid": {
+          "false": 2036
+        },
+        "orientation_valid": {
+          "false": 2036
+        },
+        "ir_valid": {
+          "true": 2036
+        },
+        "stale": {
+          "false": 2036
+        },
+        "calibration_status": {
+          "uncalibrated": 2036
+        }
+      },
+      "overall": {
+        "rows": 2036,
+        "axes": {
+          "accel_x_g": {
+            "n": 2036,
+            "mean": 1.8808135798615735,
+            "sd": 0.008561785679352236,
+            "min": 1.8598130841121496,
+            "max": 1.97196261682243
+          },
+          "accel_y_g": {
+            "n": 2036,
+            "mean": -0.10247323871252323,
+            "sd": 0.00291044983220859,
+            "min": -0.12149532710280374,
+            "max": -0.08411214953271028
+          },
+          "accel_z_g": {
+            "n": 2036,
+            "mean": -5.1420069811356095,
+            "sd": 0.00900697427523133,
+            "min": -5.155339805825243,
+            "max": -5.135922330097087
+          },
+          "gyro_x_dps": null,
+          "gyro_y_dps": null,
+          "gyro_z_dps": null
+        },
+        "accelerationNormG": {
+          "n": 2036,
+          "mean": 5.476155885472923,
+          "sd": 0.008712024502153824,
+          "min": 5.463256491986876,
+          "max": 5.502445215678859
+        }
+      },
+      "nominalTenSecondWindows": [
+        {
+          "seconds": [
+            0,
+            10
+          ],
+          "rows": 977,
+          "axes": {
+            "accel_x_g": {
+              "n": 977,
+              "mean": 1.8789447000640949,
+              "sd": 0.008360384831642196,
+              "min": 1.8598130841121496,
+              "max": 1.897196261682243
+            },
+            "accel_y_g": {
+              "n": 977,
+              "mean": -0.10236371115086461,
+              "sd": 0.003300300794711859,
+              "min": -0.12149532710280374,
+              "max": -0.08411214953271028
+            },
+            "accel_z_g": {
+              "n": 977,
+              "mean": -5.1422225755482405,
+              "sd": 0.009090751915257145,
+              "min": -5.155339805825243,
+              "max": -5.135922330097087
+            },
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": {
+            "n": 977,
+            "mean": 5.475714566852884,
+            "sd": 0.008828583328012805,
+            "min": 5.463256491986876,
+            "max": 5.4943107645526785
+          }
+        },
+        {
+          "seconds": [
+            10,
+            20
+          ],
+          "rows": 972,
+          "axes": {
+            "accel_x_g": {
+              "n": 972,
+              "mean": 1.882283373716401,
+              "sd": 0.008510950198774805,
+              "min": 1.8598130841121496,
+              "max": 1.97196261682243
+            },
+            "accel_y_g": {
+              "n": 972,
+              "mean": -0.10257297796238835,
+              "sd": 0.0025331139263990274,
+              "min": -0.12149532710280374,
+              "max": -0.08411214953271028
+            },
+            "accel_z_g": {
+              "n": 972,
+              "mean": -5.141855447680638,
+              "sd": 0.00894451130085061,
+              "min": -5.155339805825243,
+              "max": -5.135922330097087
+            },
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": {
+            "n": 972,
+            "mean": 5.476520234345597,
+            "sd": 0.008622044199774083,
+            "min": 5.463256491986876,
+            "max": 5.502445215678859
+          }
+        },
+        {
+          "seconds": [
+            20,
+            30
+          ],
+          "rows": 87,
+          "axes": {
+            "accel_x_g": {
+              "n": 87,
+              "mean": 1.8853797400365249,
+              "sd": 0.0060881415040518645,
+              "min": 1.8785046728971964,
+              "max": 1.897196261682243
+            },
+            "accel_y_g": {
+              "n": 87,
+              "mean": -0.10258889246965296,
+              "sd": 0.0019923984306575776,
+              "min": -0.102803738317757,
+              "max": -0.08411214953271028
+            },
+            "accel_z_g": {
+              "n": 87,
+              "mean": -5.1412788751255345,
+              "sd": 0.00867859484219332,
+              "min": -5.155339805825243,
+              "max": -5.135922330097087
+            },
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": {
+            "n": 87,
+            "mean": 5.477041186477563,
+            "sd": 0.008118593835423722,
+            "min": 5.469328371983667,
+            "max": 5.4943107645526785
+          }
+        },
+        {
+          "seconds": [
+            30,
+            40
+          ],
+          "rows": 0,
+          "axes": {
+            "accel_x_g": null,
+            "accel_y_g": null,
+            "accel_z_g": null,
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": null
+        },
+        {
+          "seconds": [
+            40,
+            50
+          ],
+          "rows": 0,
+          "axes": {
+            "accel_x_g": null,
+            "accel_y_g": null,
+            "accel_z_g": null,
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": null
+        },
+        {
+          "seconds": [
+            50,
+            60
+          ],
+          "rows": 0,
+          "axes": {
+            "accel_x_g": null,
+            "accel_y_g": null,
+            "accel_z_g": null,
+            "gyro_x_dps": null,
+            "gyro_y_dps": null,
+            "gyro_z_dps": null
+          },
+          "accelerationNormG": null
+        }
+      ]
+    }
+  ]
+}

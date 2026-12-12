@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "0.1",
+  "softwareVersion": "0.1.0",
+  "dataSource": "SIMULATION",
+  "note": "架空の講演用デモ。患者データではありません。測定精度の根拠には使用できません。",
+  "conditions": "100Hz生成、12秒、静止/傾き/回旋",
+  "calibration": "uncalibrated"
+}

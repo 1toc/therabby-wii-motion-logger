@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "dataSource": "SIMULATION",
+  "hardwareVerified": false,
+  "isolatedFromWorkspaceNodeModules": true,
+  "node": "v24.21.0",
+  "platform": "win32",
+  "arch": "x64",
+  "samples": 28
+}

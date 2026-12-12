@@ -1,0 +1,77 @@
+{
+  "method": "Exploratory gravity-derivative consistency on near-1g low/moderate-speed samples; linear acceleration can still confound results; not an absolute yaw reference",
+  "rankings": [
+    {
+      "sign": [
+        -1,
+        1,
+        -1
+      ],
+      "medianResidual": 0.45945944321009247,
+      "n": 86
+    },
+    {
+      "sign": [
+        -1,
+        1,
+        1
+      ],
+      "medianResidual": 0.46055999301521766,
+      "n": 86
+    },
+    {
+      "sign": [
+        1,
+        1,
+        1
+      ],
+      "medianResidual": 0.47080399616248114,
+      "n": 86
+    },
+    {
+      "sign": [
+        1,
+        1,
+        -1
+      ],
+      "medianResidual": 0.4895018241479493,
+      "n": 86
+    },
+    {
+      "sign": [
+        1,
+        -1,
+        -1
+      ],
+      "medianResidual": 0.9078626589704292,
+      "n": 86
+    },
+    {
+      "sign": [
+        1,
+        -1,
+        1
+      ],
+      "medianResidual": 0.9083186477497345,
+      "n": 86
+    },
+    {
+      "sign": [
+        -1,
+        -1,
+        -1
+      ],
+      "medianResidual": 0.9334033165273941,
+      "n": 86
+    },
+    {
+      "sign": [
+        -1,
+        -1,
+        1
+      ],
+      "medianResidual": 0.934575890474775,
+      "n": 86
+    }
+  ]
+}

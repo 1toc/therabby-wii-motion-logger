@@ -1,0 +1,20 @@
+{
+  "startedAt": "2026-12-04T22:38:45.821826+00:00",
+  "apply": true,
+  "authenticationMethod": "red_sync_host_address",
+  "target": "001ae9236d90",
+  "pairedAndHidEnabled": false,
+  "before": {
+    "name": "Nintendo RVL-CNT-01",
+    "address": "001ae9236d90",
+    "isH01Device": true,
+    "connected": false,
+    "remembered": false,
+    "authenticated": false,
+    "lastSeenSystemTime": "2026-12-05T07:38:29.237"
+  },
+  "preflightPassed": true,
+  "authenticationStatus": 258,
+  "error": "Authentication failed with Win32 status 258",
+  "endedAt": "2026-12-04T22:38:46.014579+00:00"
+}

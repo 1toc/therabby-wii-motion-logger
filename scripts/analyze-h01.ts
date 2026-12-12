@@ -1,0 +1,22 @@
+import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { parseCSV } from '../hub/recording/csv.js';
+const folder='recordings';
+const matching=readdirSync(folder).filter(f=>f.endsWith('.json')).map(file=>({file,meta:JSON.parse(readFileSync(join(folder,file),'utf8').replace(/^\uFEFF/,''))})).filter(x=>x.meta.note==='H01_静止とボタン_校正前'&&x.meta.dataSource==='LIVE');
+const mean=(xs:number[])=>xs.reduce((a,b)=>a+b,0)/xs.length;
+const summarize=(xs:number[])=>xs.length?{n:xs.length,mean:mean(xs),sd:Math.sqrt(mean(xs.map(x=>(x-mean(xs))**2))),min:Math.min(...xs),max:Math.max(...xs)}:null;
+const sessions=matching.map(({file,meta})=>{
+ const csvFile=file.replace(/\.json$/,'.csv');const [headers,...data]=parseCSV(readFileSync(join(folder,csvFile),'utf8'));
+ const rows=data.map(v=>Object.fromEntries(headers.map((h,i)=>[h,v[i]]))),times=rows.map(r=>Number(r.elapsed_ms));
+ const transitions:{button:string;startMs:number;endMs:number;open?:boolean}[]=[];const down=new Map<string,number>();
+ rows.forEach((r,i)=>{for(const [button,pressed] of Object.entries(JSON.parse(r.buttons||'{}'))){if(pressed&&!down.has(button))down.set(button,times[i]);else if(!pressed&&down.has(button)){transitions.push({button,startMs:down.get(button)!,endMs:times[i]});down.delete(button);}}});
+ for(const [button,startMs] of down)transitions.push({button,startMs,endMs:times.at(-1)!,open:true});
+ const firstPress=Math.min(...transitions.map(t=>t.startMs),10000);
+ const quiet=rows.filter(r=>Number(r.elapsed_ms)>=1000&&Number(r.elapsed_ms)<Math.min(6000,firstPress));
+ const columns=['accel_x_g','accel_y_g','accel_z_g','gyro_x_dps','gyro_y_dps','gyro_z_dps'];
+ const counts=(col:string)=>rows.reduce((out,r)=>{out[r[col]]=(out[r[col]]??0)+1;return out;},{} as Record<string,number>);
+ return {csvFile,metadataFile:file,startedAt:meta.startedAt,rows:rows.length,durationMs:meta.recording.durationMs,observedHz:(rows.length-1)*1000/(times.at(-1)!-times[0]),hostIntervalMs:summarize(times.slice(1).map((t,i)=>t-times[i])),sequenceDiscontinuities:rows.slice(1).filter((r,i)=>Number(r.sequence)-Number(rows[i].sequence)!==1).length,flags:Object.fromEntries(['data_source','connection_status','stale','accel_valid','gyro_valid','orientation_valid','ir_valid','calibration_status'].map(c=>[c,counts(c)])),buttonIntervals:transitions,quietWindowMs:[1000,Math.min(6000,firstPress)],quiet:Object.fromEntries(columns.map(c=>[c,summarize(quiet.filter(r=>r[c]!=='').map(r=>Number(r[c])))])),quietAccelerationNormG:summarize(quiet.map(r=>Math.hypot(Number(r.accel_x_g),Number(r.accel_y_g),Number(r.accel_z_g))))};
+}).sort((a,b)=>b.startedAt.localeCompare(a.startedAt));
+mkdirSync('docs/validation',{recursive:true});
+writeFileSync('docs/validation/h01-analysis.json',JSON.stringify({analysis:'H01 actual hardware CSV inspection; original recordings unchanged',sessions},null,2));
+console.log(JSON.stringify(sessions.map(s=>({csv:s.csvFile,rows:s.rows,durationMs:s.durationMs,hz:s.observedHz,quietAccelNorm:s.quietAccelerationNormG,buttons:s.buttonIntervals})),null,2));

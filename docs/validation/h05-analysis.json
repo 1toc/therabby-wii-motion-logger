@@ -1,0 +1,156 @@
+{
+  "csvPath": "recordings/ec0ec3cc-9209-4315-897f-3fffeeef3410.csv",
+  "metadataPath": "recordings/ec0ec3cc-9209-4315-897f-3fffeeef3410.json",
+  "sourceSha256": {
+    "recordings/ec0ec3cc-9209-4315-897f-3fffeeef3410.csv": "7ade67a11ebe1f7102e3e878886a169d2e7d835f08d34fc13a90ad65dbcb3007",
+    "recordings/ec0ec3cc-9209-4315-897f-3fffeeef3410.json": "8f14173fdaaa8755685655daa2a548c94c480a1c0f918b7883733defda75b1b9"
+  },
+  "deviceId": "00191d5a71a5",
+  "rows": 6321,
+  "sensorSamples": 6315,
+  "markerRows": 6,
+  "durationMs": 65946.26190000027,
+  "observedSensorHz": 95.76097671949647,
+  "hostIntervalMs": {
+    "n": 6314,
+    "mean": 10.442667089008552,
+    "sd": 5.347057804033756,
+    "min": 0,
+    "max": 84
+  },
+  "checks": {
+    "correctDevice": true,
+    "correctSession": true,
+    "metadataRowCountMatches": true,
+    "stopped": true,
+    "allLiveConnectedFresh": true,
+    "allAccelerationValid": true,
+    "unavailableGyroAndOrientationStoredBlank": true,
+    "sampleSequenceContinuous": true,
+    "sampleTimesNondecreasing": true,
+    "sixMarkers": true,
+    "csvMatchesLiveCapturesWithDocumentedBoundary": true
+  },
+  "poses": [
+    {
+      "pose": "face_up",
+      "startMarkerRow": 2,
+      "endMarkerRow": 592,
+      "markerDurationMs": 6001,
+      "rows": 589,
+      "axes": {
+        "accel_x_g": {
+          "n": 589,
+          "mean": 0.16282166516861407,
+          "sd": 0.008380701413587469,
+          "min": 0.14705882352941177,
+          "max": 0.24509803921568626
+        },
+        "accel_y_g": {
+          "n": 589,
+          "mean": -0.05558573853989761,
+          "sd": 0.008294547905937815,
+          "min": -0.06,
+          "max": -0.04
+        },
+        "accel_z_g": {
+          "n": 589,
+          "mean": 0.991356690847356,
+          "sd": 0.012182320442792152,
+          "min": 0.9797979797979798,
+          "max": 1.02020202020202
+        }
+      },
+      "normG": {
+        "n": 589,
+        "mean": 1.0062490945806908,
+        "sd": 0.011788203135912058,
+        "min": 0.9925877184380517,
+        "max": 1.0354660495651515
+      },
+      "captureMatches": false,
+      "websocketRows": 588,
+      "matchingBoundary": "last_csv_sample_follows_collection"
+    },
+    {
+      "pose": "face_down",
+      "startMarkerRow": 2811,
+      "endMarkerRow": 3372,
+      "markerDurationMs": 6001,
+      "rows": 560,
+      "axes": {
+        "accel_x_g": {
+          "n": 560,
+          "mean": 0.021953781512604974,
+          "sd": 0.004649221843766945,
+          "min": 0.00980392156862745,
+          "max": 0.0392156862745098
+        },
+        "accel_y_g": {
+          "n": 560,
+          "mean": -0.08489285714285649,
+          "sd": 0.010673195015398882,
+          "min": -0.16,
+          "max": 0
+        },
+        "accel_z_g": {
+          "n": 560,
+          "mean": -1.035569985569985,
+          "sd": 0.008619140750480906,
+          "min": -1.0404040404040404,
+          "max": -1.02020202020202
+        }
+      },
+      "normG": {
+        "n": 560,
+        "mean": 1.0393406913722956,
+        "sd": 0.008643490649536728,
+        "min": 1.020390429951584,
+        "max": 1.0459342414028872
+      },
+      "captureMatches": true,
+      "websocketRows": 560,
+      "matchingBoundary": "exact"
+    },
+    {
+      "pose": "nose_up",
+      "startMarkerRow": 5733,
+      "endMarkerRow": 6322,
+      "markerDurationMs": 6002,
+      "rows": 588,
+      "axes": {
+        "accel_x_g": {
+          "n": 588,
+          "mean": 0.010871015072695712,
+          "sd": 0.005225328803286385,
+          "min": 0,
+          "max": 0.029411764705882353
+        },
+        "accel_y_g": {
+          "n": 588,
+          "mean": -1.0524829931972748,
+          "sd": 0.009686833578743231,
+          "min": -1.06,
+          "max": -1.04
+        },
+        "accel_z_g": {
+          "n": 588,
+          "mean": 0.020889163746306835,
+          "sd": 0.010349440270642562,
+          "min": -0.010101010101010102,
+          "max": 0.050505050505050504
+        }
+      },
+      "normG": {
+        "n": 588,
+        "mean": 1.052810651957718,
+        "sd": 0.009641988611898241,
+        "min": 1.0400490519225816,
+        "max": 1.0606143225310707
+      },
+      "captureMatches": true,
+      "websocketRows": 588,
+      "matchingBoundary": "exact"
+    }
+  ]
+}

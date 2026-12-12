@@ -1,0 +1,179 @@
+{
+  "checkedAt": "2026-12-04T23:10:42.311Z",
+  "userReportedMotionPlusAttached": true,
+  "before": {
+    "mode": "LIVE",
+    "connected": true,
+    "device": {
+      "id": "00191d5a71a5",
+      "name": "Nintendo RVL-CNT-01",
+      "path": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "vendorId": 1406,
+      "productId": 774,
+      "verifiedHardware": false
+    },
+    "error": "Error: MotionPlusは未確認です: Error: HID memory read error 7",
+    "recording": {
+      "id": "ec0ec3cc-9209-4315-897f-3fffeeef3410",
+      "state": "stopped",
+      "samples": 6321,
+      "durationMs": 65946.26190000027,
+      "note": "H05_別リモコン_加速度3姿勢",
+      "conditions": "別リモコン単体。利用者の姿勢保持の申告後、各6秒をAPI markerで区切る。校正・姿勢リセットなし。",
+      "error": null
+    },
+    "scenario": "still",
+    "calibration": {
+      "status": "uncalibrated",
+      "progress": 0,
+      "message": "静止校正が必要です"
+    }
+  },
+  "result": {
+    "type": "result",
+    "id": "mp-reconnect",
+    "ok": true,
+    "result": {
+      "mode": "LIVE",
+      "connected": true,
+      "device": {
+        "id": "00191d5a71a5",
+        "name": "Nintendo RVL-CNT-01",
+        "path": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+        "vendorId": 1406,
+        "productId": 774,
+        "verifiedHardware": false
+      },
+      "error": null,
+      "recording": {
+        "id": "ec0ec3cc-9209-4315-897f-3fffeeef3410",
+        "state": "stopped",
+        "samples": 6321,
+        "durationMs": 65946.26190000027,
+        "note": "H05_別リモコン_加速度3姿勢",
+        "conditions": "別リモコン単体。利用者の姿勢保持の申告後、各6秒をAPI markerで区切る。校正・姿勢リセットなし。",
+        "error": null
+      },
+      "scenario": "still",
+      "calibration": {
+        "status": "uncalibrated",
+        "progress": 0,
+        "message": "静止校正が必要です"
+      }
+    }
+  },
+  "after": {
+    "mode": "LIVE",
+    "connected": true,
+    "device": {
+      "id": "00191d5a71a5",
+      "name": "Nintendo RVL-CNT-01",
+      "path": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "vendorId": 1406,
+      "productId": 774,
+      "verifiedHardware": false
+    },
+    "error": null,
+    "recording": {
+      "id": "ec0ec3cc-9209-4315-897f-3fffeeef3410",
+      "state": "stopped",
+      "samples": 6321,
+      "durationMs": 65946.26190000027,
+      "note": "H05_別リモコン_加速度3姿勢",
+      "conditions": "別リモコン単体。利用者の姿勢保持の申告後、各6秒をAPI markerで区切る。校正・姿勢リセットなし。",
+      "error": null
+    },
+    "scenario": "still",
+    "calibration": {
+      "status": "uncalibrated",
+      "progress": 0,
+      "message": "静止校正が必要です"
+    }
+  },
+  "frameCount": 198,
+  "freshLiveFrames": 198,
+  "motionPlusFrames": 198,
+  "validGyroFrames": 198,
+  "lastFrame": {
+    "schemaVersion": "0.1",
+    "deviceId": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "deviceType": "wii_remote",
+    "timestamp": 1796425842307,
+    "monotonicMs": 7728426.6485,
+    "sequence": 267979,
+    "dataSource": "LIVE",
+    "connection": {
+      "connected": true,
+      "motionPlusConnected": true,
+      "batteryPercent": 57,
+      "error": null
+    },
+    "acceleration": {
+      "x": 0.029411764705882353,
+      "y": -0.06,
+      "z": 0.9797979797979798,
+      "unit": "g",
+      "valid": true,
+      "timestamp": 1796425842307
+    },
+    "gyroscope": {
+      "x": 14.018012783265542,
+      "y": -16.923300406740267,
+      "z": 10.023242300987798,
+      "unit": "deg/s",
+      "valid": true,
+      "timestamp": 1796425842307
+    },
+    "orientation": {
+      "pitch": 8.068754219001539,
+      "roll": -19.76075513119517,
+      "yaw": 21.03080858346842,
+      "quaternion": {
+        "w": 0.9640196841276891,
+        "x": 0.099385339511721,
+        "y": -0.15564258137838635,
+        "z": 0.19121712728299958
+      },
+      "estimated": true,
+      "valid": true,
+      "timestamp": 1796425842307
+    },
+    "infrared": {
+      "pointCount": 0,
+      "points": [],
+      "valid": true,
+      "timestamp": 1796425842307
+    },
+    "buttons": {
+      "values": {
+        "1": false,
+        "2": false,
+        "Left": false,
+        "Right": false,
+        "Down": false,
+        "Up": false,
+        "+": false,
+        "B": false,
+        "A": false,
+        "-": false,
+        "HOME": false
+      },
+      "valid": true,
+      "timestamp": 1796425842307
+    },
+    "quality": {
+      "sampleRateHz": 99.48053075579526,
+      "calibrated": false,
+      "calibrationStatus": "uncalibrated",
+      "calibrationProgress": 0,
+      "stale": false,
+      "invalidReports": 0
+    },
+    "extension": {
+      "type": "motion_plus",
+      "nunchuk": null,
+      "balance": null
+    },
+    "eventMarker": ""
+  }
+}

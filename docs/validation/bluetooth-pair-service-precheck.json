@@ -1,0 +1,22 @@
+{
+  "startedAt": "2026-12-04T22:40:34.671842+00:00",
+  "apply": true,
+  "authenticationMethod": "legacy_hid_no_auth",
+  "target": "001ae9236d90",
+  "pairedAndHidEnabled": false,
+  "before": {
+    "name": "Nintendo RVL-CNT-01",
+    "address": "001ae9236d90",
+    "isH01Device": true,
+    "connected": false,
+    "remembered": false,
+    "authenticated": false,
+    "lastSeenSystemTime": "2026-12-05T07:40:30.452"
+  },
+  "preflightPassed": true,
+  "freshInquiryError": null,
+  "serviceQueryStatus": 0,
+  "services": [],
+  "error": "The discovered device did not advertise the standard HID service",
+  "endedAt": "2026-12-04T22:40:40.749949+00:00"
+}

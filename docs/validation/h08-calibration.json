@@ -1,0 +1,122 @@
+{
+  "checkedAt": "2026-12-05T02:08:26.802Z",
+  "state": {
+    "mode": "LIVE",
+    "connected": true,
+    "device": {
+      "id": "00191d5a71a5",
+      "name": "Nintendo RVL-CNT-01",
+      "path": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "vendorId": 1406,
+      "productId": 774,
+      "verifiedHardware": false
+    },
+    "error": null,
+    "recording": {
+      "id": null,
+      "state": "idle",
+      "samples": 0,
+      "durationMs": 0,
+      "note": "",
+      "conditions": "",
+      "error": null
+    },
+    "scenario": "still",
+    "calibration": {
+      "status": "success",
+      "progress": 1,
+      "message": "静止バイアス校正が完了しました"
+    }
+  },
+  "recording": {
+    "id": "c1500530-e169-46cc-afb0-090d22030444",
+    "state": "recording",
+    "samples": 0,
+    "durationMs": 0,
+    "note": "H08_factory_fast_motion_return",
+    "conditions": "MotionPlus工場fast/slow校正・指数写像積分。利用者が机上で画面正面に向け静止と申告後、校正・姿勢基準を設定。速い往復後に同じ正面へ戻す。センサーバーなし。",
+    "error": null
+  },
+  "lastFrame": {
+    "schemaVersion": "0.1",
+    "deviceId": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "deviceType": "wii_remote",
+    "timestamp": 1796436506791,
+    "monotonicMs": 8756.7312,
+    "sequence": 529,
+    "dataSource": "LIVE",
+    "connection": {
+      "connected": true,
+      "motionPlusConnected": true,
+      "batteryPercent": 48,
+      "error": null
+    },
+    "acceleration": {
+      "x": -0.00980392156862745,
+      "y": -0.06,
+      "z": 1,
+      "unit": "g",
+      "valid": true,
+      "timestamp": 1796436506791
+    },
+    "gyroscope": {
+      "x": 0.40614487321346004,
+      "y": -0.2700508791511451,
+      "z": 0.1694526330659354,
+      "unit": "deg/s",
+      "valid": true,
+      "timestamp": 1796436506791
+    },
+    "orientation": {
+      "pitch": -2.4296917217428087,
+      "roll": 0.24382208939176067,
+      "yaw": 0.137082439022951,
+      "quaternion": {
+        "w": 0.9997721910585917,
+        "x": -0.021203953127571194,
+        "y": 0.0021019051094366037,
+        "z": 0.0012411094139994706
+      },
+      "estimated": true,
+      "valid": true,
+      "timestamp": 1796436506791
+    },
+    "infrared": {
+      "pointCount": 0,
+      "points": [],
+      "valid": true,
+      "timestamp": 1796436506791
+    },
+    "buttons": {
+      "values": {
+        "1": false,
+        "2": false,
+        "Left": false,
+        "Right": false,
+        "Down": false,
+        "Up": false,
+        "+": false,
+        "B": false,
+        "A": false,
+        "-": false,
+        "HOME": false
+      },
+      "valid": true,
+      "timestamp": 1796436506791
+    },
+    "quality": {
+      "sampleRateHz": 99.22516173701361,
+      "calibrated": true,
+      "calibrationStatus": "success",
+      "calibrationProgress": 1,
+      "stale": false,
+      "invalidReports": 0
+    },
+    "extension": {
+      "type": "motion_plus",
+      "nunchuk": null,
+      "balance": null
+    },
+    "eventMarker": ""
+  }
+}

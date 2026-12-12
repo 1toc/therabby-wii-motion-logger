@@ -1,0 +1,45 @@
+{
+  "deviceId": "00191d5a71a5",
+  "deviceName": "Nintendo RVL-CNT-01",
+  "frames": 192,
+  "source": "LIVE",
+  "connection": {
+    "connected": true,
+    "motionPlusConnected": false,
+    "batteryPercent": 65,
+    "error": "Error: MotionPlusは未確認です: Error: HID memory read error 7"
+  },
+  "acceleration": {
+    "x": 0.029411764705882353,
+    "y": -0.06,
+    "z": 1.02020202020202,
+    "unit": "g",
+    "valid": true,
+    "timestamp": 1796424854792
+  },
+  "gyroscope": {
+    "x": null,
+    "y": null,
+    "z": null,
+    "unit": "deg/s",
+    "valid": false,
+    "timestamp": null
+  },
+  "orientation": {
+    "pitch": null,
+    "roll": null,
+    "yaw": null,
+    "quaternion": null,
+    "estimated": true,
+    "valid": false,
+    "timestamp": null
+  },
+  "quality": {
+    "sampleRateHz": 98.88453202745143,
+    "calibrated": false,
+    "calibrationStatus": "uncalibrated",
+    "calibrationProgress": 0,
+    "stale": false,
+    "invalidReports": 0
+  }
+}

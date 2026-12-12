@@ -1,0 +1,372 @@
+{
+  "dataSource": "SIMULATION",
+  "hardwareVerified": false,
+  "durationSeconds": 600.002556,
+  "recording": {
+    "id": "94ef7ca6-064b-4c30-bcb1-5ea38770f099",
+    "state": "stopped",
+    "samples": 56589,
+    "durationMs": 600003.0854,
+    "note": "SIMULATION real-time soak",
+    "conditions": "600s / nominal 100Hz",
+    "error": null
+  },
+  "memorySamples": [
+    {
+      "elapsedSeconds": 10.0009133,
+      "heapMiB": 9.064010620117188,
+      "rssMiB": 68.80859375,
+      "rows": 953
+    },
+    {
+      "elapsedSeconds": 20.0004105,
+      "heapMiB": 10.397781372070312,
+      "rssMiB": 71.0078125,
+      "rows": 1890
+    },
+    {
+      "elapsedSeconds": 30.000291100000002,
+      "heapMiB": 10.6376953125,
+      "rssMiB": 71.94140625,
+      "rows": 2809
+    },
+    {
+      "elapsedSeconds": 40.0000499,
+      "heapMiB": 11.011428833007812,
+      "rssMiB": 72.69921875,
+      "rows": 3739
+    },
+    {
+      "elapsedSeconds": 50.0003242,
+      "heapMiB": 12.074378967285156,
+      "rssMiB": 73.73828125,
+      "rows": 4692
+    },
+    {
+      "elapsedSeconds": 60.0006809,
+      "heapMiB": 12.641777038574219,
+      "rssMiB": 74.6171875,
+      "rows": 5627
+    },
+    {
+      "elapsedSeconds": 70.0006339,
+      "heapMiB": 9.472175598144531,
+      "rssMiB": 76.95703125,
+      "rows": 6574
+    },
+    {
+      "elapsedSeconds": 80.0006,
+      "heapMiB": 10.313018798828125,
+      "rssMiB": 77.328125,
+      "rows": 7533
+    },
+    {
+      "elapsedSeconds": 90.0004555,
+      "heapMiB": 10.912643432617188,
+      "rssMiB": 77.3671875,
+      "rows": 8486
+    },
+    {
+      "elapsedSeconds": 100.0010639,
+      "heapMiB": 11.634658813476562,
+      "rssMiB": 77.00390625,
+      "rows": 9440
+    },
+    {
+      "elapsedSeconds": 110.00266090000001,
+      "heapMiB": 14.41412353515625,
+      "rssMiB": 76.89453125,
+      "rows": 10346
+    },
+    {
+      "elapsedSeconds": 120.00206209999999,
+      "heapMiB": 12.541938781738281,
+      "rssMiB": 77.546875,
+      "rows": 11222
+    },
+    {
+      "elapsedSeconds": 130.0020577,
+      "heapMiB": 15.013687133789062,
+      "rssMiB": 78.125,
+      "rows": 12165
+    },
+    {
+      "elapsedSeconds": 140.00254819999998,
+      "heapMiB": 14.235763549804688,
+      "rssMiB": 78.62890625,
+      "rows": 13110
+    },
+    {
+      "elapsedSeconds": 150.00383399999998,
+      "heapMiB": 13.662498474121094,
+      "rssMiB": 79.0546875,
+      "rows": 14057
+    },
+    {
+      "elapsedSeconds": 160.00477719999998,
+      "heapMiB": 15.164039611816406,
+      "rssMiB": 79.83984375,
+      "rows": 14954
+    },
+    {
+      "elapsedSeconds": 170.004503,
+      "heapMiB": 16.73656463623047,
+      "rssMiB": 80.1796875,
+      "rows": 15851
+    },
+    {
+      "elapsedSeconds": 180.00596879999998,
+      "heapMiB": 16.34307098388672,
+      "rssMiB": 80.90625,
+      "rows": 16800
+    },
+    {
+      "elapsedSeconds": 190.0071408,
+      "heapMiB": 8.778526306152344,
+      "rssMiB": 84.546875,
+      "rows": 17748
+    },
+    {
+      "elapsedSeconds": 200.00875209999998,
+      "heapMiB": 12.536422729492188,
+      "rssMiB": 88.1171875,
+      "rows": 18701
+    },
+    {
+      "elapsedSeconds": 210.00823259999999,
+      "heapMiB": 15.745025634765625,
+      "rssMiB": 88.04296875,
+      "rows": 19654
+    },
+    {
+      "elapsedSeconds": 220.0083744,
+      "heapMiB": 12.167800903320312,
+      "rssMiB": 88.04296875,
+      "rows": 20592
+    },
+    {
+      "elapsedSeconds": 230.00981399999998,
+      "heapMiB": 14.29144287109375,
+      "rssMiB": 88.21484375,
+      "rows": 21507
+    },
+    {
+      "elapsedSeconds": 240.0111138,
+      "heapMiB": 16.454261779785156,
+      "rssMiB": 87.73828125,
+      "rows": 22420
+    },
+    {
+      "elapsedSeconds": 250.031678,
+      "heapMiB": 12.963470458984375,
+      "rssMiB": 87.91015625,
+      "rows": 23358
+    },
+    {
+      "elapsedSeconds": 260.0317443,
+      "heapMiB": 15.943008422851562,
+      "rssMiB": 87.98046875,
+      "rows": 24304
+    },
+    {
+      "elapsedSeconds": 270.03298060000003,
+      "heapMiB": 18.35047149658203,
+      "rssMiB": 88.0390625,
+      "rows": 25232
+    },
+    {
+      "elapsedSeconds": 280.03222860000005,
+      "heapMiB": 15.232841491699219,
+      "rssMiB": 88.203125,
+      "rows": 26189
+    },
+    {
+      "elapsedSeconds": 290.03246780000006,
+      "heapMiB": 18.433998107910156,
+      "rssMiB": 87.796875,
+      "rows": 27149
+    },
+    {
+      "elapsedSeconds": 300.0320405,
+      "heapMiB": 15.382392883300781,
+      "rssMiB": 88.015625,
+      "rows": 28111
+    },
+    {
+      "elapsedSeconds": 310.0322899,
+      "heapMiB": 17.60517120361328,
+      "rssMiB": 88.140625,
+      "rows": 29048
+    },
+    {
+      "elapsedSeconds": 320.0320747,
+      "heapMiB": 20.01593017578125,
+      "rssMiB": 88.21484375,
+      "rows": 30003
+    },
+    {
+      "elapsedSeconds": 330.0324423,
+      "heapMiB": 16.267845153808594,
+      "rssMiB": 88.2421875,
+      "rows": 30962
+    },
+    {
+      "elapsedSeconds": 340.03401930000007,
+      "heapMiB": 18.77948760986328,
+      "rssMiB": 89.02734375,
+      "rows": 31918
+    },
+    {
+      "elapsedSeconds": 350.0359915,
+      "heapMiB": 14.355796813964844,
+      "rssMiB": 89.19921875,
+      "rows": 32860
+    },
+    {
+      "elapsedSeconds": 360.0379075,
+      "heapMiB": 10.525344848632812,
+      "rssMiB": 89.19921875,
+      "rows": 33813
+    },
+    {
+      "elapsedSeconds": 370.038107,
+      "heapMiB": 13.384635925292969,
+      "rssMiB": 89.0859375,
+      "rows": 34759
+    },
+    {
+      "elapsedSeconds": 380.03836980000005,
+      "heapMiB": 16.257095336914062,
+      "rssMiB": 89.1484375,
+      "rows": 35714
+    },
+    {
+      "elapsedSeconds": 390.0381996,
+      "heapMiB": 12.780433654785156,
+      "rssMiB": 89.2890625,
+      "rows": 36664
+    },
+    {
+      "elapsedSeconds": 400.0381152,
+      "heapMiB": 15.418647766113281,
+      "rssMiB": 89.3671875,
+      "rows": 37608
+    },
+    {
+      "elapsedSeconds": 410.0400273,
+      "heapMiB": 17.891326904296875,
+      "rssMiB": 89.3671875,
+      "rows": 38545
+    },
+    {
+      "elapsedSeconds": 420.0404201,
+      "heapMiB": 14.367164611816406,
+      "rssMiB": 89.53515625,
+      "rows": 39506
+    },
+    {
+      "elapsedSeconds": 430.0405285,
+      "heapMiB": 17.050704956054688,
+      "rssMiB": 89.66796875,
+      "rows": 40464
+    },
+    {
+      "elapsedSeconds": 440.0403946,
+      "heapMiB": 16.84008026123047,
+      "rssMiB": 89.69140625,
+      "rows": 41297
+    },
+    {
+      "elapsedSeconds": 450.0401664,
+      "heapMiB": 18.45409393310547,
+      "rssMiB": 89.7265625,
+      "rows": 42206
+    },
+    {
+      "elapsedSeconds": 460.04007680000007,
+      "heapMiB": 21.022232055664062,
+      "rssMiB": 89.3125,
+      "rows": 43156
+    },
+    {
+      "elapsedSeconds": 470.04038190000006,
+      "heapMiB": 16.79041290283203,
+      "rssMiB": 97.80078125,
+      "rows": 44115
+    },
+    {
+      "elapsedSeconds": 480.04072370000006,
+      "heapMiB": 13.14117431640625,
+      "rssMiB": 101.97265625,
+      "rows": 45084
+    },
+    {
+      "elapsedSeconds": 490.04034659999996,
+      "heapMiB": 21.90831756591797,
+      "rssMiB": 101.9765625,
+      "rows": 46042
+    },
+    {
+      "elapsedSeconds": 500.04169690000003,
+      "heapMiB": 17.6629638671875,
+      "rssMiB": 102.24609375,
+      "rows": 46982
+    },
+    {
+      "elapsedSeconds": 510.0422871,
+      "heapMiB": 13.675697326660156,
+      "rssMiB": 101.828125,
+      "rows": 47936
+    },
+    {
+      "elapsedSeconds": 520.0446352,
+      "heapMiB": 22.016868591308594,
+      "rssMiB": 102.1484375,
+      "rows": 48876
+    },
+    {
+      "elapsedSeconds": 530.0459181,
+      "heapMiB": 18.26067352294922,
+      "rssMiB": 102.2734375,
+      "rows": 49838
+    },
+    {
+      "elapsedSeconds": 540.0457251,
+      "heapMiB": 14.350028991699219,
+      "rssMiB": 102.31640625,
+      "rows": 50795
+    },
+    {
+      "elapsedSeconds": 550.0457317,
+      "heapMiB": 23.07318115234375,
+      "rssMiB": 102.31640625,
+      "rows": 51753
+    },
+    {
+      "elapsedSeconds": 560.0454533000001,
+      "heapMiB": 19.35003662109375,
+      "rssMiB": 102.31640625,
+      "rows": 52716
+    },
+    {
+      "elapsedSeconds": 570.046936,
+      "heapMiB": 15.78985595703125,
+      "rssMiB": 102.3203125,
+      "rows": 53686
+    },
+    {
+      "elapsedSeconds": 580.0462324,
+      "heapMiB": 24.89385223388672,
+      "rssMiB": 102.4453125,
+      "rows": 54661
+    },
+    {
+      "elapsedSeconds": 590.046591,
+      "heapMiB": 21.166481018066406,
+      "rssMiB": 102.578125,
+      "rows": 55628
+    }
+  ],
+  "error": null,
+  "passed": true
+}

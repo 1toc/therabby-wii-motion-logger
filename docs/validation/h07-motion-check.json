@@ -1,0 +1,21 @@
+{
+  "csv": "recordings/6ac3b8bd-5144-481e-97a4-b149d4050c8e.csv",
+  "userObserved": "F5後、軽い左右ひねりでモデルが消えずに動いた",
+  "samples": 5560,
+  "durationMs": 61280.0,
+  "nonExpectedFlags": {
+    "gyro_valid": 0,
+    "orientation_valid": 1,
+    "accel_valid": 0,
+    "stale": 0,
+    "connection_status": 0,
+    "data_source": 0
+  },
+  "sequenceDiscontinuities": 0,
+  "maxHostIntervalMs": 308.0,
+  "peakGyroNormDps": 868.8323770851187,
+  "rollRangeDeg": [
+    -88.31990628712377,
+    84.51234692767451
+  ]
+}

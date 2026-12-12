@@ -1,0 +1,594 @@
+{
+  "checkedAt": "2026-12-05T01:48:00.988Z",
+  "deviceId": "00191d5a71a5",
+  "reports": [
+    {
+      "t": 1796435279488,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279498,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279513,
+      "hex": "3720007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279519,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279529,
+      "hex": "3720007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279538,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279548,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279558,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279582,
+      "hex": "3720007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279584,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279593,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279603,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279613,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279623,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279633,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279642,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279652,
+      "hex": "3720007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279662,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279677,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279681,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279696,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279702,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279713,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279722,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279737,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279746,
+      "hex": "3760607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279753,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279763,
+      "hex": "3720007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279773,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279786,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279796,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279803,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279813,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279823,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279833,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279849,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279855,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279865,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279878,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279886,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279900,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279905,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279915,
+      "hex": "3740607d8298ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279932,
+      "hex": "3740607d8298ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279943,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279952,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279963,
+      "hex": "3740407d8298ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279971,
+      "hex": "3740607d8298ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279981,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435279992,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280001,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280007,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280022,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280029,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280043,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280049,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280058,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280068,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280082,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280092,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280101,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280112,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280120,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280130,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280145,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280151,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280164,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280171,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280184,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280193,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280202,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280216,
+      "hex": "3720007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280226,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280232,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280242,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280252,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280270,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280280,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280290,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280300,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280302,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280314,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280331,
+      "hex": "3720007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280341,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280351,
+      "hex": "3760007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280365,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280371,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280376,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280385,
+      "hex": "3700007e8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280400,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280405,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280416,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280430,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280436,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280446,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280456,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280466,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280476,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280491,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280500,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280508,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280518,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280534,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280538,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280555,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280559,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280570,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280579,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280589,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280601,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280617,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280620,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280632,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280641,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280652,
+      "hex": "3760007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280668,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280679,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280688,
+      "hex": "3740407d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280701,
+      "hex": "3760207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280710,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280714,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280721,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280736,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280742,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280752,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280763,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280772,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280784,
+      "hex": "3740407d8298ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280798,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280808,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280814,
+      "hex": "3760607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280826,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280835,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280848,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280855,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280865,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280875,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280885,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280896,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280915,
+      "hex": "3720007d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280916,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280926,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280936,
+      "hex": "3740607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280949,
+      "hex": "3740207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280956,
+      "hex": "3720207d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280966,
+      "hex": "3760607d8299ffffffffffffffffffffffffffffffff"
+    },
+    {
+      "t": 1796435280976,
+      "hex": "3740007d8299ffffffffffffffffffffffffffffffff"
+    }
+  ]
+}

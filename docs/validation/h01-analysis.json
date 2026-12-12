@@ -1,0 +1,243 @@
+{
+  "analysis": "H01 actual hardware CSV inspection; original recordings unchanged",
+  "sessions": [
+    {
+      "csvFile": "b8e5d664-6623-49d8-9dad-131d355850d6.csv",
+      "metadataFile": "b8e5d664-6623-49d8-9dad-131d355850d6.json",
+      "startedAt": "2026-12-04T21:20:40.671Z",
+      "rows": 2102,
+      "durationMs": 21277.771699999925,
+      "observedHz": 98.75440658049354,
+      "hostIntervalMs": {
+        "n": 2101,
+        "mean": 10.126130414088529,
+        "sd": 3.821553608795296,
+        "min": 0,
+        "max": 40
+      },
+      "sequenceDiscontinuities": 0,
+      "flags": {
+        "data_source": {
+          "LIVE": 2102
+        },
+        "connection_status": {
+          "connected": 2102
+        },
+        "stale": {
+          "false": 2102
+        },
+        "accel_valid": {
+          "true": 2102
+        },
+        "gyro_valid": {
+          "true": 2102
+        },
+        "orientation_valid": {
+          "false": 2102
+        },
+        "ir_valid": {
+          "true": 2102
+        },
+        "calibration_status": {
+          "uncalibrated": 2102
+        }
+      },
+      "buttonIntervals": [
+        {
+          "button": "A",
+          "startMs": 7170,
+          "endMs": 9735
+        },
+        {
+          "button": "B",
+          "startMs": 12401,
+          "endMs": 16682
+        }
+      ],
+      "quietWindowMs": [
+        1000,
+        6000
+      ],
+      "quiet": {
+        "accel_x_g": {
+          "n": 494,
+          "mean": 1.8928071436679264,
+          "sd": 0.009336751976657919,
+          "min": 1.8785046728971964,
+          "max": 1.925233644859813
+        },
+        "accel_y_g": {
+          "n": 494,
+          "mean": -0.10363615725150524,
+          "sd": 0.003855685558396291,
+          "min": -0.12149532710280374,
+          "max": -0.102803738317757
+        },
+        "accel_z_g": {
+          "n": 494,
+          "mean": -5.1490114382296275,
+          "sd": 0.009101246494929046,
+          "min": -5.155339805825243,
+          "max": -5.135922330097087
+        },
+        "gyro_x_dps": {
+          "n": 494,
+          "mean": 13.123931101162816,
+          "sd": 0.3117632064728849,
+          "min": 12.274840209180708,
+          "max": 14.018012783265542
+        },
+        "gyro_y_dps": {
+          "n": 494,
+          "mean": -15.80882266453691,
+          "sd": 2.841646668825944,
+          "min": -25.711795467751305,
+          "max": 4.2126670540383495
+        },
+        "gyro_z_dps": {
+          "n": 494,
+          "mean": 9.333236490412546,
+          "sd": 0.29154698982253907,
+          "min": 8.497966298663567,
+          "max": 10.386403253922138
+        }
+      },
+      "quietAccelerationNormG": {
+        "n": 494,
+        "mean": 5.486883065825062,
+        "sd": 0.008787669100756082,
+        "min": 5.469647757899827,
+        "max": 5.504055024201571
+      }
+    },
+    {
+      "csvFile": "f3d05f21-d855-4a38-b6fa-a23ccd6de391.csv",
+      "metadataFile": "f3d05f21-d855-4a38-b6fa-a23ccd6de391.json",
+      "startedAt": "2026-12-04T21:19:27.861Z",
+      "rows": 3582,
+      "durationMs": 36239.27910000016,
+      "observedHz": 98.86529913586041,
+      "hostIntervalMs": {
+        "n": 3581,
+        "mean": 10.114772409941358,
+        "sd": 4.115337592674477,
+        "min": 0,
+        "max": 46
+      },
+      "sequenceDiscontinuities": 0,
+      "flags": {
+        "data_source": {
+          "LIVE": 3582
+        },
+        "connection_status": {
+          "connected": 3582
+        },
+        "stale": {
+          "false": 3582
+        },
+        "accel_valid": {
+          "true": 3582
+        },
+        "gyro_valid": {
+          "true": 3582
+        },
+        "orientation_valid": {
+          "false": 3582
+        },
+        "ir_valid": {
+          "true": 3582
+        },
+        "calibration_status": {
+          "uncalibrated": 3582
+        }
+      },
+      "buttonIntervals": [
+        {
+          "button": "A",
+          "startMs": 13785,
+          "endMs": 14574
+        },
+        {
+          "button": "A",
+          "startMs": 14605,
+          "endMs": 14617
+        },
+        {
+          "button": "A",
+          "startMs": 14626,
+          "endMs": 14635
+        },
+        {
+          "button": "A",
+          "startMs": 14680,
+          "endMs": 14691
+        },
+        {
+          "button": "A",
+          "startMs": 14701,
+          "endMs": 16283
+        },
+        {
+          "button": "B",
+          "startMs": 26344,
+          "endMs": 29545
+        }
+      ],
+      "quietWindowMs": [
+        1000,
+        6000
+      ],
+      "quiet": {
+        "accel_x_g": {
+          "n": 494,
+          "mean": 1.898880018161855,
+          "sd": 0.01023923457825708,
+          "min": 1.8785046728971964,
+          "max": 1.925233644859813
+        },
+        "accel_y_g": {
+          "n": 494,
+          "mean": -0.10424155283968488,
+          "sd": 0.004980735607674688,
+          "min": -0.12149532710280374,
+          "max": -0.102803738317757
+        },
+        "accel_z_g": {
+          "n": 494,
+          "mean": -5.146535120474829,
+          "sd": 0.00966655471023271,
+          "min": -5.155339805825243,
+          "max": -5.135922330097087
+        },
+        "gyro_x_dps": {
+          "n": 494,
+          "mean": 13.53237690166954,
+          "sd": 0.3052337950323774,
+          "min": 12.56536897152818,
+          "max": 14.453805926786751
+        },
+        "gyro_y_dps": {
+          "n": 494,
+          "mean": -16.30254512605655,
+          "sd": 1.4062673763279252,
+          "min": -20.19174898314933,
+          "max": -11.693782684485763
+        },
+        "gyro_z_dps": {
+          "n": 494,
+          "mean": 9.713158718097699,
+          "sd": 0.31583977727176793,
+          "min": 8.861127251597908,
+          "max": 10.531667635095873
+        }
+      },
+      "quietAccelerationNormG": {
+        "n": 494,
+        "mean": 5.486671335681936,
+        "sd": 0.009803934502454781,
+        "min": 5.469647757899827,
+        "max": 5.504055024201571
+      }
+    }
+  ]
+}

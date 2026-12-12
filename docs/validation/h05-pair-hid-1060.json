@@ -1,0 +1,23 @@
+{
+  "startedAt": "2026-12-04T22:50:49.487472+00:00",
+  "apply": true,
+  "authenticationMethod": "legacy_hid_no_auth",
+  "target": "00191d5a71a5",
+  "pairedAndHidEnabled": false,
+  "initialInquiryError": null,
+  "before": {
+    "name": "Nintendo RVL-CNT-01",
+    "address": "00191d5a71a5",
+    "isH01Device": false,
+    "connected": false,
+    "remembered": false,
+    "authenticated": false,
+    "lastSeenSystemTime": "2026-12-05T07:50:52.072"
+  },
+  "preflightPassed": true,
+  "serviceQueryStatus": 0,
+  "services": [],
+  "hidEnableStatus": 1060,
+  "error": "HID enabling failed: 1060; authentication and HID exposure must be checked separately",
+  "endedAt": "2026-12-04T22:51:06.186701+00:00"
+}

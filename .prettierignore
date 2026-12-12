@@ -1,0 +1,10 @@
+node_modules
+dist
+releases
+recordings
+profiles
+test-results
+.npm-cache
+package-lock.json
+sample-data
+apps/motion-logger/public/sample-demo.csv

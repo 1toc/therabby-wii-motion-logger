@@ -1,0 +1,114 @@
+{
+  "checkedAt": "2026-12-05T02:10:16.803Z",
+  "sessionId": "c1500530-e169-46cc-afb0-090d22030444",
+  "frames": 494,
+  "validOrientationFrames": 494,
+  "pose": {
+    "pitch": {
+      "mean": -4.1735257827904055,
+      "min": -4.343655925727937,
+      "max": -4.0713936046404395
+    },
+    "roll": {
+      "mean": -1.1811276814487084,
+      "min": -1.234011495105545,
+      "max": -1.130335550689332
+    },
+    "yaw": {
+      "mean": 142.47387173494192,
+      "min": 142.26182583582755,
+      "max": 142.86484500512248
+    }
+  },
+  "lastFrame": {
+    "schemaVersion": "0.1",
+    "deviceId": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "deviceType": "wii_remote",
+    "timestamp": 1796436616796,
+    "monotonicMs": 118762.0973,
+    "sequence": 11274,
+    "dataSource": "LIVE",
+    "connection": {
+      "connected": true,
+      "motionPlusConnected": true,
+      "batteryPercent": 48,
+      "error": null
+    },
+    "acceleration": {
+      "x": -0.00980392156862745,
+      "y": -0.04,
+      "z": 1,
+      "unit": "g",
+      "valid": true,
+      "timestamp": 1796436616796
+    },
+    "gyroscope": {
+      "x": 0.21413349476140198,
+      "y": -0.2700508791511451,
+      "z": 0.05635770662999384,
+      "unit": "deg/s",
+      "valid": true,
+      "timestamp": 1796436616796
+    },
+    "orientation": {
+      "pitch": -4.326716687258503,
+      "roll": -1.2102443751648613,
+      "yaw": 142.86484500512248,
+      "quaternion": {
+        "w": 0.3185561573568338,
+        "x": -0.0020150789058801383,
+        "y": -0.03914241404210595,
+        "z": 0.9470933351523532
+      },
+      "estimated": true,
+      "valid": true,
+      "timestamp": 1796436616796
+    },
+    "infrared": {
+      "pointCount": 0,
+      "points": [],
+      "valid": true,
+      "timestamp": 1796436616796
+    },
+    "buttons": {
+      "values": {
+        "1": false,
+        "2": false,
+        "Left": false,
+        "Right": false,
+        "Down": false,
+        "Up": false,
+        "+": false,
+        "B": false,
+        "A": false,
+        "-": false,
+        "HOME": false
+      },
+      "valid": true,
+      "timestamp": 1796436616796
+    },
+    "quality": {
+      "sampleRateHz": 102.70993104337295,
+      "calibrated": true,
+      "calibrationStatus": "success",
+      "calibrationProgress": 1,
+      "stale": false,
+      "invalidReports": 0
+    },
+    "extension": {
+      "type": "motion_plus",
+      "nunchuk": null,
+      "balance": null
+    },
+    "eventMarker": ""
+  },
+  "stopped": {
+    "id": "c1500530-e169-46cc-afb0-090d22030444",
+    "state": "stopped",
+    "samples": 10745,
+    "durationMs": 110002.3238,
+    "note": "H08_factory_fast_motion_return",
+    "conditions": "MotionPlus工場fast/slow校正・指数写像積分。利用者が机上で画面正面に向け静止と申告後、校正・姿勢基準を設定。速い往復後に同じ正面へ戻す。センサーバーなし。",
+    "error": null
+  }
+}

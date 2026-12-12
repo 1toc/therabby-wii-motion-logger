@@ -1,0 +1,39 @@
+{
+  "dataSource": "LIVE",
+  "deviceId": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&27ff60ca&1&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+  "frameCount": 191,
+  "firstSequence": 182165,
+  "lastSequence": 182355,
+  "connection": {
+    "connected": true,
+    "motionPlusConnected": false,
+    "batteryPercent": 83,
+    "error": "Error: MotionPlusは未確認です: Error: HID memory read error 7"
+  },
+  "stale": false,
+  "acceleration": {
+    "x": 1.97196261682243,
+    "y": -0.08411214953271028,
+    "z": -5.155339805825243,
+    "unit": "g",
+    "valid": true,
+    "timestamp": 1796424104164
+  },
+  "gyroscope": {
+    "x": null,
+    "y": null,
+    "z": null,
+    "unit": "deg/s",
+    "valid": false,
+    "timestamp": null
+  },
+  "orientationValid": false,
+  "sampleRateHz": 96.592167944783,
+  "infrared": {
+    "pointCount": 0,
+    "points": [],
+    "valid": true,
+    "timestamp": 1796424104164
+  },
+  "recordingStarted": false
+}

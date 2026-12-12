@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-12-05T01:44:59.048Z",
+  "deviceId": "00191d5a71a5",
+  "connected": {
+    "mode": "LIVE",
+    "connected": true,
+    "device": {
+      "id": "00191d5a71a5",
+      "name": "Nintendo RVL-CNT-01",
+      "path": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "vendorId": 1406,
+      "productId": 774,
+      "verifiedHardware": false
+    },
+    "error": null,
+    "recording": {
+      "id": null,
+      "state": "idle",
+      "samples": 0,
+      "durationMs": 0,
+      "note": "",
+      "conditions": "",
+      "error": null
+    },
+    "scenario": "still",
+    "calibration": {
+      "status": "uncalibrated",
+      "progress": 0,
+      "message": "静止校正が必要です"
+    }
+  },
+  "begun": {
+    "mode": "LIVE",
+    "connected": true,
+    "device": {
+      "id": "00191d5a71a5",
+      "name": "Nintendo RVL-CNT-01",
+      "path": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "vendorId": 1406,
+      "productId": 774,
+      "verifiedHardware": false
+    },
+    "error": null,
+    "recording": {
+      "id": null,
+      "state": "idle",
+      "samples": 0,
+      "durationMs": 0,
+      "note": "",
+      "conditions": "",
+      "error": null
+    },
+    "scenario": "still",
+    "calibration": {
+      "status": "collecting",
+      "progress": 0,
+      "message": "机上で3秒間静止してください"
+    }
+  },
+  "result": {
+    "mode": "LIVE",
+    "connected": true,
+    "device": {
+      "id": "00191d5a71a5",
+      "name": "Nintendo RVL-CNT-01",
+      "path": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "vendorId": 1406,
+      "productId": 774,
+      "verifiedHardware": false
+    },
+    "error": null,
+    "recording": {
+      "id": null,
+      "state": "idle",
+      "samples": 0,
+      "durationMs": 0,
+      "note": "",
+      "conditions": "",
+      "error": null
+    },
+    "scenario": "still",
+    "calibration": {
+      "status": "success",
+      "progress": 1,
+      "message": "静止バイアス校正が完了しました"
+    }
+  }
+}

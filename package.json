@@ -1,0 +1,38 @@
+{
+  "name": "therabby-wii",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx hub/main.ts",
+    "build": "tsc --noEmit && vite build",
+    "start": "tsx hub/main.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "test:ui": "playwright test",
+    "sample": "tsx scripts/generate-sample.ts",
+    "test:soak": "tsx scripts/soak.ts",
+    "licenses": "tsx scripts/licenses.ts",
+    "package:release": "tsx scripts/package-release.ts",
+    "format": "prettier --write hub shared apps/motion-logger/src apps/motion-logger/components tests scripts"
+  },
+  "dependencies": {
+    "node-hid": "3.2.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.181.2",
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "@playwright/test": "1.57.0",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.181.0",
+    "@types/ws": "8.18.1",
+    "prettier": "3.8.5",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}

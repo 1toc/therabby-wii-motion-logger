@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-12-05T01:54:37.585Z",
+  "state": {
+    "mode": "LIVE",
+    "connected": true,
+    "device": {
+      "id": "00191d5a71a5",
+      "name": "Nintendo RVL-CNT-01",
+      "path": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "vendorId": 1406,
+      "productId": 774,
+      "verifiedHardware": false
+    },
+    "error": null,
+    "recording": {
+      "id": null,
+      "state": "idle",
+      "samples": 0,
+      "durationMs": 0,
+      "note": "",
+      "conditions": "",
+      "error": null
+    },
+    "scenario": "still",
+    "calibration": {
+      "status": "uncalibrated",
+      "progress": 0,
+      "message": "静止校正が必要です"
+    }
+  },
+  "calibrationError": null,
+  "frames": 215,
+  "validGyroFrames": 0,
+  "invalidGyroFrames": 214,
+  "lastFrame": {
+    "schemaVersion": "0.1",
+    "deviceId": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "deviceType": "wii_remote",
+    "timestamp": 1796435677569,
+    "monotonicMs": 27554.6099,
+    "sequence": 214,
+    "dataSource": "LIVE",
+    "connection": {
+      "connected": true,
+      "motionPlusConnected": true,
+      "batteryPercent": 48,
+      "error": null
+    },
+    "acceleration": {
+      "x": 0.00980392156862745,
+      "y": -0.04,
+      "z": 1,
+      "unit": "g",
+      "valid": true,
+      "timestamp": 1796435677569
+    },
+    "gyroscope": {
+      "x": null,
+      "y": null,
+      "z": null,
+      "unit": "deg/s",
+      "valid": false,
+      "timestamp": null
+    },
+    "orientation": {
+      "pitch": null,
+      "roll": null,
+      "yaw": null,
+      "quaternion": null,
+      "estimated": true,
+      "valid": false,
+      "timestamp": null
+    },
+    "infrared": {
+      "pointCount": 0,
+      "points": [],
+      "valid": true,
+      "timestamp": 1796435677569
+    },
+    "buttons": {
+      "values": {
+        "1": false,
+        "2": false,
+        "Left": false,
+        "Right": false,
+        "Down": false,
+        "Up": false,
+        "+": false,
+        "B": false,
+        "A": false,
+        "-": false,
+        "HOME": false
+      },
+      "valid": true,
+      "timestamp": 1796435677569
+    },
+    "quality": {
+      "sampleRateHz": 99.12898997977874,
+      "calibrated": false,
+      "calibrationStatus": "uncalibrated",
+      "calibrationProgress": 0,
+      "stale": false,
+      "invalidReports": 0
+    },
+    "extension": {
+      "type": "motion_plus",
+      "nunchuk": null,
+      "balance": null
+    },
+    "eventMarker": ""
+  }
+}

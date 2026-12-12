@@ -1,0 +1,55 @@
+{
+  "readOnly": true,
+  "inquiryRequested": true,
+  "startedAt": "2026-12-04T22:35:21.614762+00:00",
+  "radios": [
+    {
+      "index": 0,
+      "radioInfoStatus": 0,
+      "manufacturerId": 2,
+      "connectable": true,
+      "cached": {
+        "devices": [
+          {
+            "name": "Nintendo RVL-WBC-01",
+            "address": "001e35b53d84",
+            "isH01Device": false,
+            "connected": false,
+            "remembered": true,
+            "authenticated": true,
+            "lastSeenSystemTime": "2026-08-09T15:32:38.193"
+          }
+        ],
+        "error": null
+      },
+      "inquiries": [
+        {
+          "devices": [
+            {
+              "name": "",
+              "address": "001ae9236d90",
+              "isH01Device": true,
+              "connected": false,
+              "remembered": false,
+              "authenticated": false,
+              "lastSeenSystemTime": "2026-12-04T22:35:31.940",
+              "lastSeenChanged": true
+            },
+            {
+              "name": "Nintendo RVL-WBC-01",
+              "address": "001e35b53d84",
+              "isH01Device": false,
+              "connected": false,
+              "remembered": true,
+              "authenticated": true,
+              "lastSeenSystemTime": "2026-12-04T22:35:31.940",
+              "lastSeenChanged": true
+            }
+          ],
+          "error": null
+        }
+      ]
+    }
+  ],
+  "endedAt": "2026-12-04T22:35:31.942194+00:00"
+}

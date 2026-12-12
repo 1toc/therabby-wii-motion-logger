@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:therabby:frame:0.1",
+  "title": "Therabby Wii Hub Frame v0.1",
+  "description": "型の交換用スキーマ。実行時の範囲・整合性検証はshared/types.tsのvalidFrameでも実施する。",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "deviceId",
+    "deviceType",
+    "timestamp",
+    "monotonicMs",
+    "sequence",
+    "dataSource",
+    "connection",
+    "acceleration",
+    "gyroscope",
+    "orientation",
+    "infrared",
+    "buttons",
+    "quality",
+    "extension",
+    "eventMarker"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "0.1" },
+    "deviceId": { "type": "string" },
+    "deviceType": { "enum": ["wii_remote", "balance_board"] },
+    "timestamp": { "type": "number" },
+    "monotonicMs": { "type": "number" },
+    "sequence": { "type": "integer", "minimum": 0 },
+    "dataSource": { "enum": ["LIVE", "SIMULATION", "REPLAY"] },
+    "recordedSource": { "enum": ["LIVE", "SIMULATION", "REPLAY"] },
+    "acceleration": { "$ref": "#/$defs/vector" },
+    "gyroscope": { "$ref": "#/$defs/vector" },
+    "connection": {
+      "type": "object",
+      "required": [
+        "connected",
+        "motionPlusConnected",
+        "batteryPercent",
+        "error"
+      ],
+      "properties": {
+        "connected": { "type": "boolean" },
+        "motionPlusConnected": { "type": "boolean" },
+        "batteryPercent": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "error": { "type": ["string", "null"] }
+      }
+    },
+    "orientation": {
+      "type": "object",
+      "required": [
+        "pitch",
+        "roll",
+        "yaw",
+        "quaternion",
+        "estimated",
+        "valid",
+        "timestamp"
+      ],
+      "properties": {
+        "pitch": { "type": ["number", "null"] },
+        "roll": { "type": ["number", "null"] },
+        "yaw": { "type": ["number", "null"] },
+        "quaternion": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "required": ["w", "x", "y", "z"],
+              "properties": {
+                "w": { "type": "number" },
+                "x": { "type": "number" },
+                "y": { "type": "number" },
+                "z": { "type": "number" }
+              }
+            }
+          ]
+        },
+        "estimated": { "const": true },
+        "valid": { "type": "boolean" },
+        "timestamp": { "type": ["number", "null"] }
+      }
+    },
+    "infrared": {
+      "type": "object",
+      "required": ["pointCount", "points", "valid", "timestamp"],
+      "properties": {
+        "pointCount": { "type": "integer", "minimum": 0, "maximum": 4 },
+        "valid": { "type": "boolean" },
+        "timestamp": { "type": ["number", "null"] },
+        "points": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "required": ["index", "x", "y"],
+            "properties": {
+              "index": { "type": "integer", "minimum": 0, "maximum": 3 },
+              "x": { "type": "integer", "minimum": 0, "maximum": 1023 },
+              "y": { "type": "integer", "minimum": 0, "maximum": 767 }
+            }
+          }
+        }
+      }
+    },
+    "buttons": {
+      "type": "object",
+      "required": ["values", "valid", "timestamp"],
+      "properties": {
+        "values": {
+          "type": "object",
+          "additionalProperties": { "type": "boolean" }
+        },
+        "valid": { "type": "boolean" },
+        "timestamp": { "type": ["number", "null"] }
+      }
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "sampleRateHz",
+        "calibrated",
+        "calibrationStatus",
+        "calibrationProgress",
+        "stale",
+        "invalidReports"
+      ],
+      "properties": {
+        "sampleRateHz": { "type": ["number", "null"] },
+        "calibrated": { "type": "boolean" },
+        "calibrationStatus": {
+          "enum": ["uncalibrated", "collecting", "success", "failed"]
+        },
+        "calibrationProgress": { "type": "number", "minimum": 0, "maximum": 1 },
+        "stale": { "type": "boolean" },
+        "invalidReports": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "extension": {
+      "type": "object",
+      "required": ["type", "nunchuk", "balance"]
+    },
+    "eventMarker": { "type": "string" }
+  },
+  "$defs": {
+    "vector": {
+      "type": "object",
+      "required": ["x", "y", "z", "unit", "valid", "timestamp"],
+      "properties": {
+        "x": { "type": ["number", "null"] },
+        "y": { "type": ["number", "null"] },
+        "z": { "type": ["number", "null"] },
+        "unit": { "type": "string" },
+        "valid": { "type": "boolean" },
+        "timestamp": { "type": ["number", "null"] }
+      }
+    }
+  }
+}

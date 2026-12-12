@@ -1,0 +1,425 @@
+:root {
+  font-family: "Segoe UI", "Yu Gothic UI", Meiryo, sans-serif;
+  color: #102b4b;
+  background: #edf3f5;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button,
+select,
+a,
+textarea {
+  font: inherit;
+}
+button,
+.toolbar a {
+  border: 1px solid #9ab6c3;
+  background: white;
+  border-radius: 8px;
+  color: #143d52;
+  padding: 9px 12px;
+  min-height: 40px;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover,
+.toolbar a:hover {
+  background: #e2f5f1;
+}
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #007c78;
+  outline-offset: 2px;
+}
+.toolbar {
+  max-width: 1080px;
+  margin: 16px auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  font-size: 13px;
+}
+.toolbar label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.toolbar select {
+  min-height: 40px;
+  border: 1px solid #9ab6c3;
+  border-radius: 8px;
+  max-width: 100%;
+  background: white;
+  color: #102b4b;
+  padding: 6px;
+}
+.session-select {
+  flex: 1;
+  min-width: 240px;
+}
+.session-select select {
+  min-width: 0;
+  flex: 1;
+}
+#status {
+  max-width: 1000px;
+  margin: 18px auto;
+  padding: 0 16px;
+}
+#status:empty {
+  display: none;
+}
+[hidden] {
+  display: none !important;
+}
+#sheet {
+  background: white;
+  max-width: 1000px;
+  margin: 18px auto 40px;
+  padding: 30px 34px;
+  box-shadow: 0 7px 30px #143d5210;
+  border-radius: 12px;
+}
+.sheet-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 3px solid #008d85;
+  padding-bottom: 16px;
+}
+.wordmark {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #087a76;
+}
+h1 {
+  font-size: 25px;
+  margin: 5px 0 0;
+}
+h2 {
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+h2 small {
+  font-weight: 400;
+  color: #52667a;
+}
+.source-badge {
+  font-weight: 800;
+  font-size: 13px;
+  border: 1px solid #007c78;
+  border-radius: 6px;
+  padding: 7px;
+  white-space: nowrap;
+}
+.simulation {
+  color: #8a4b00;
+  background: #fff3d9;
+  border-color: #ba7c25;
+}
+.session-meta {
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 12px 0;
+  color: #3a5262;
+  overflow-wrap: anywhere;
+}
+.session-meta small {
+  font-size: 10px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.stats > div {
+  padding: 12px 15px;
+  background: #eff7f6;
+  border-radius: 8px;
+}
+.stats span {
+  display: block;
+  font-size: 12px;
+  color: #52667a;
+}
+.stats strong {
+  display: block;
+  font-size: 29px;
+  margin-top: 3px;
+}
+.stats small {
+  font-size: 15px;
+}
+.quality {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #52667a;
+}
+.report-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 18px 0;
+}
+.report-grid article {
+  border: 1px solid #d2e1e6;
+  border-radius: 8px;
+  padding: 13px;
+  min-width: 0;
+}
+.report-grid p,
+.comparison p,
+.interpretation p {
+  font-size: 11px;
+  line-height: 1.65;
+  margin: 6px 0 0;
+  color: #425b68;
+}
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+svg text {
+  fill: #193d4f;
+  font:
+    14px "Segoe UI",
+    "Yu Gothic UI",
+    sans-serif;
+  text-anchor: middle;
+}
+svg .zone {
+  font-size: 20px;
+  font-weight: 750;
+}
+svg .value {
+  font-size: 30px;
+  font-weight: 800;
+}
+svg .axis {
+  text-anchor: end;
+  font-size: 12px;
+}
+.probe-key {
+  color: #9d5b17;
+}
+.matrix {
+  font-size: 12px;
+  width: 100%;
+  border-collapse: collapse;
+}
+.matrix caption {
+  text-align: left;
+  color: #52667a;
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+.matrix th,
+.matrix td {
+  padding: 9px 5px;
+  text-align: center;
+  border: 1px solid #dbe6ea;
+}
+.matrix .diagonal {
+  background: #dff3ef;
+  font-weight: 750;
+}
+.matrix th {
+  font-weight: 600;
+  background: #f4f7f8;
+}
+.comparison {
+  padding: 12px 15px;
+  background: #f5f8fa;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+.interpretation {
+  border-top: 1px solid #d6e2e7;
+  padding-top: 12px;
+}
+.notes {
+  margin-top: 14px;
+}
+.notes textarea {
+  width: 100%;
+  min-height: 75px;
+  border: 1px solid #c6d7df;
+  border-radius: 6px;
+  padding: 10px;
+  resize: vertical;
+  font-size: 12px;
+}
+.notes p {
+  min-height: 60px;
+  white-space: pre-wrap;
+  font-size: 12px;
+}
+.trial-details {
+  margin-top: 18px;
+  font-size: 12px;
+}
+.trial-details summary {
+  cursor: pointer;
+  padding: 10px;
+}
+.table-scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+td,
+th {
+  padding: 8px;
+  border-bottom: 1px solid #d5e1e6;
+  text-align: left;
+}
+.empty-chart {
+  min-height: 80px;
+  display: grid;
+  place-items: center;
+}
+@media (max-width: 650px) {
+  #sheet {
+    margin: 10px;
+    padding: 18px 14px;
+  }
+  .sheet-title {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  h1 {
+    font-size: 20px;
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .report-grid {
+    grid-template-columns: 1fr;
+  }
+  .toolbar label {
+    flex-wrap: wrap;
+  }
+  .session-select {
+    width: 100%;
+  }
+  .source-badge {
+    font-size: 11px;
+  }
+}
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+@media print {
+  :root {
+    background: white;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  body {
+    margin: 0;
+  }
+  .toolbar,
+  #status,
+  .trial-details {
+    display: none !important;
+  }
+  #sheet {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
+  .sheet-title {
+    padding-bottom: 8px;
+  }
+  h1 {
+    font-size: 19px;
+  }
+  h2 {
+    font-size: 12px;
+  }
+  .session-meta {
+    font-size: 10px;
+    line-height: 1.7;
+    margin: 8px 0;
+  }
+  .session-meta small {
+    font-size: 9px;
+  }
+  .stats {
+    gap: 8px;
+  }
+  .stats > div {
+    padding: 8px 10px;
+  }
+  .stats strong {
+    font-size: 23px;
+  }
+  .stats span,
+  .quality {
+    font-size: 10px;
+  }
+  .quality {
+    margin: 6px 0;
+  }
+  .report-grid {
+    gap: 10px;
+    margin: 10px 0;
+    grid-template-columns: 1fr 1fr;
+  }
+  .report-grid article {
+    padding: 9px;
+  }
+  .report-grid p,
+  .comparison p,
+  .interpretation p {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+  .matrix th,
+  .matrix td {
+    padding: 7px 3px;
+    font-size: 10px;
+  }
+  .comparison {
+    padding: 8px 10px;
+    margin-bottom: 10px;
+  }
+  .interpretation {
+    padding-top: 8px;
+  }
+  .notes {
+    margin-top: 10px;
+  }
+  .notes textarea {
+    min-height: 55px;
+    font-size: 10px;
+  }
+  .notes p {
+    font-size: 10px;
+    min-height: 45px;
+  }
+  article,
+  section {
+    break-inside: avoid;
+  }
+}

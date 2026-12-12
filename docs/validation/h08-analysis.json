@@ -1,0 +1,82 @@
+{
+  "sessionId": "c1500530-e169-46cc-afb0-090d22030444",
+  "csvPath": "recordings/c1500530-e169-46cc-afb0-090d22030444.csv",
+  "sourceUnchanged": true,
+  "rows": 10745,
+  "durationMs": 110002.3238,
+  "conversion": {
+    "motionPlusConversion": "per_axis_factory_fast_slow_crc32",
+    "motionPlusCalibrationHex": "7ba578fa791c2d30cd2f3391c80171077d8a7b567ac032efc74c38d62d63899a",
+    "orientationIntegration": "quaternion_exponential_map"
+  },
+  "finalConversion": {
+    "motionPlusConversion": "per_axis_factory_fast_slow_crc32",
+    "motionPlusCalibrationHex": "7ba578fa791c2d30cd2f3391c80171077d8a7b567ac032efc74c38d62d63899a",
+    "orientationIntegration": "quaternion_exponential_map"
+  },
+  "factoryCrcValid": true,
+  "rawPackets": 7739,
+  "modeCounts": {
+    "x": {
+      "slow": 7728,
+      "fast": 11,
+      "switches": 2
+    },
+    "y": {
+      "slow": 7645,
+      "fast": 94,
+      "switches": 34
+    },
+    "z": {
+      "slow": 7476,
+      "fast": 263,
+      "switches": 70
+    }
+  },
+  "flags": {
+    "gyro_valid": {
+      "true": 10745
+    },
+    "orientation_valid": {
+      "true": 10745
+    },
+    "accel_valid": {
+      "true": 10745
+    },
+    "stale": {
+      "false": 10745
+    },
+    "data_source": {
+      "LIVE": 10745
+    },
+    "connection_status": {
+      "connected": 10745
+    }
+  },
+  "sequenceDiscontinuities": 0,
+  "hostIntervalMs": {
+    "n": 10744,
+    "mean": 10.237807148175726,
+    "min": 0,
+    "max": 80
+  },
+  "returnedPose": {
+    "pitch": {
+      "mean": -4.1735257827904055,
+      "min": -4.343655925727937,
+      "max": -4.0713936046404395
+    },
+    "roll": {
+      "mean": -1.1811276814487084,
+      "min": -1.234011495105545,
+      "max": -1.130335550689332
+    },
+    "yaw": {
+      "mean": 142.47387173494192,
+      "min": 142.26182583582755,
+      "max": 142.86484500512248
+    }
+  },
+  "result": "FAIL: user-reported return to the same screen-facing direction left approximately 142 degrees of relative yaw",
+  "limitations": "Return direction is user-reported, not measured by an external jig. No IR reference, no second MotionPlus. This test does not establish that the remaining error is solely hardware or solely software."
+}

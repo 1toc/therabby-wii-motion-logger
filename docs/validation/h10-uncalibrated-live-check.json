@@ -1,0 +1,83 @@
+{
+  "checkedAt": "2026-12-05T02:41:17.955Z",
+  "frames": 58,
+  "gyroValidFrames": 58,
+  "orientationValidFrames": 0,
+  "lastFrame": {
+    "schemaVersion": "0.1",
+    "deviceId": "\\\\?\\HID#{00001124-0000-1000-8000-00805f9b34fb}_VID&0002057e_PID&0306#9&3a60baf1&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+    "deviceType": "wii_remote",
+    "timestamp": 1796438477934,
+    "monotonicMs": 3732.2806,
+    "sequence": 58,
+    "dataSource": "LIVE",
+    "connection": {
+      "connected": true,
+      "motionPlusConnected": true,
+      "batteryPercent": 53,
+      "error": null
+    },
+    "acceleration": {
+      "x": 0,
+      "y": -0.06,
+      "z": 1,
+      "unit": "g",
+      "valid": true,
+      "timestamp": 1796438477934
+    },
+    "gyroscope": {
+      "x": 25.72952471257556,
+      "y": -3.4711508793582224,
+      "z": 9.245510236138019,
+      "unit": "deg/s",
+      "valid": true,
+      "timestamp": 1796438477934
+    },
+    "orientation": {
+      "pitch": null,
+      "roll": null,
+      "yaw": null,
+      "quaternion": null,
+      "estimated": true,
+      "valid": false,
+      "timestamp": null
+    },
+    "infrared": {
+      "pointCount": 0,
+      "points": [],
+      "valid": true,
+      "timestamp": 1796438477934
+    },
+    "buttons": {
+      "values": {
+        "1": false,
+        "2": false,
+        "Left": false,
+        "Right": false,
+        "Down": false,
+        "Up": false,
+        "+": false,
+        "B": false,
+        "A": false,
+        "-": false,
+        "HOME": false
+      },
+      "valid": true,
+      "timestamp": 1796438477934
+    },
+    "quality": {
+      "sampleRateHz": 58.56784962077831,
+      "calibrated": false,
+      "calibrationStatus": "uncalibrated",
+      "calibrationProgress": 0,
+      "stale": false,
+      "invalidReports": 0
+    },
+    "extension": {
+      "type": "motion_plus",
+      "nunchuk": null,
+      "balance": null
+    },
+    "eventMarker": ""
+  }
+}

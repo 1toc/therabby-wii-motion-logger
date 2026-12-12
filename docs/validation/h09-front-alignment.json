@@ -1,0 +1,100 @@
+{
+  "sessionId": "cffa4e0d-aa94-4a27-90d0-c71ea140e7f1",
+  "userConfirmed": "Aボタンで正面を設定できた",
+  "rows": 13366,
+  "events": [
+    {
+      "marker": "front_alignment_manual_wii_a",
+      "elapsedMs": "83112",
+      "after": [
+        {
+          "elapsed_ms": "83116",
+          "pitch_deg": "0.09890519945905968",
+          "roll_deg": "-0.04739547966196044",
+          "yaw_deg": "0.010998769306757604",
+          "orientation_valid": "true"
+        },
+        {
+          "elapsed_ms": "83126",
+          "pitch_deg": "0.3625527200530344",
+          "roll_deg": "-0.34874752049002256",
+          "yaw_deg": "0.013105335806528253",
+          "orientation_valid": "true"
+        },
+        {
+          "elapsed_ms": "83136",
+          "pitch_deg": "0.6061147182711187",
+          "roll_deg": "-0.741550756325234",
+          "yaw_deg": "-0.05688265102105618",
+          "orientation_valid": "true"
+        },
+        {
+          "elapsed_ms": "83146",
+          "pitch_deg": "0.7976001863884215",
+          "roll_deg": "-1.0289369804788069",
+          "yaw_deg": "-0.20116979989639208",
+          "orientation_valid": "true"
+        },
+        {
+          "elapsed_ms": "83156",
+          "pitch_deg": "0.9584289266875298",
+          "roll_deg": "-1.1473608218793423",
+          "yaw_deg": "-0.3783649605768304",
+          "orientation_valid": "true"
+        }
+      ]
+    },
+    {
+      "marker": "front_alignment_manual_wii_a",
+      "elapsedMs": "103320",
+      "after": [
+        {
+          "elapsed_ms": "103326",
+          "pitch_deg": "-0.08059768521200457",
+          "roll_deg": "0.00855238912451594",
+          "yaw_deg": "-0.06813041615748697",
+          "orientation_valid": "true"
+        },
+        {
+          "elapsed_ms": "103344",
+          "pitch_deg": "-0.31103644345814363",
+          "roll_deg": "0.16060501837724675",
+          "yaw_deg": "-0.3245885528542573",
+          "orientation_valid": "true"
+        },
+        {
+          "elapsed_ms": "103353",
+          "pitch_deg": "-0.3868630090171302",
+          "roll_deg": "0.3215730957064434",
+          "yaw_deg": "-0.49531737725326425",
+          "orientation_valid": "true"
+        },
+        {
+          "elapsed_ms": "103363",
+          "pitch_deg": "-0.37781189712447344",
+          "roll_deg": "0.4724477716992714",
+          "yaw_deg": "-0.6293921249543035",
+          "orientation_valid": "true"
+        },
+        {
+          "elapsed_ms": "103372",
+          "pitch_deg": "-0.31242065196236996",
+          "roll_deg": "0.6536398970444841",
+          "yaw_deg": "-0.7132452545750325",
+          "orientation_valid": "true"
+        }
+      ]
+    }
+  ],
+  "metadataEvents": [
+    {
+      "timestamp": "2026-12-05T02:31:35.521Z",
+      "event": "front_alignment_manual_wii_a"
+    },
+    {
+      "timestamp": "2026-12-05T02:31:55.729Z",
+      "event": "front_alignment_manual_wii_a"
+    }
+  ],
+  "recordingStopped": true
+}

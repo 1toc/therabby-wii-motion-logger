@@ -1,0 +1,12 @@
+node_modules/
+dist/
+recordings/
+profiles/
+test-results/
+playwright-report/
+*.log
+.npm-cache/
+.validation-runtime/
+__pycache__/
+*.pyc
+releases/
